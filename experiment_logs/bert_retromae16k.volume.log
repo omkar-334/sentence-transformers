@@ -1,0 +1,1647 @@
+>> python /repo/ex/train_retromae.py --model google-bert/bert-base-uncased --output_dir /out/bert_retromae16k --batch_size 128 --num_samples 2200000 --max_steps 16000
+2026-12-01 04:18:33 - HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+2026-12-01 04:18:34 - HTTP Request: HEAD https://huggingface.co/google-bert/bert-base-uncased/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-01 04:18:34 - Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-01 04:18:34 - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+2026-12-01 04:18:34 - HTTP Request: HEAD https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-01 04:18:34 - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google-bert/bert-base-uncased/86b5e0934494bd15c9632b12f734a8a67f723594/config.json?%2Fgoogle-bert%2Fbert-base-uncased%2Fresolve%2F86b5e0934494bd15c9632b12f734a8a67f723594%2Fconfig.json=&etag=%2245a2321a7ecfdaaf60a6c1fd7f5463994cc8907d%22 "HTTP/1.1 200 OK"
+2026-12-01 04:18:34 - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/google-bert/bert-base-uncased/86b5e0934494bd15c9632b12f734a8a67f723594/config.json?%2Fgoogle-bert%2Fbert-base-uncased%2Fresolve%2F86b5e0934494bd15c9632b12f734a8a67f723594%2Fconfig.json=&etag=%2245a2321a7ecfdaaf60a6c1fd7f5463994cc8907d%22 "HTTP/1.1 200 OK"
+2026-12-01 04:18:34 - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+2026-12-01 04:18:35 - HTTP Request: HEAD https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/model.safetensors "HTTP/1.1 302 Found"
+2026-12-01 04:18:35 - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/xet-read-token/86b5e0934494bd15c9632b12f734a8a67f723594 "HTTP/1.1 200 OK"
+
+[transformers] [1mBertModel LOAD REPORT[0m from: google-bert/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+2026-12-01 04:18:44 - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+2026-12-01 04:18:44 - HTTP Request: HEAD https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/processor_config.json "HTTP/1.1 404 Not Found"
+2026-12-01 04:18:44 - HTTP Request: HEAD https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-01 04:18:44 - HTTP Request: HEAD https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-01 04:18:45 - HTTP Request: HEAD https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-01 04:18:45 - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google-bert/bert-base-uncased/86b5e0934494bd15c9632b12f734a8a67f723594/tokenizer_config.json?%2Fgoogle-bert%2Fbert-base-uncased%2Fresolve%2F86b5e0934494bd15c9632b12f734a8a67f723594%2Ftokenizer_config.json=&etag=%22e5c73d8a50df1f56fb5b0b8002d7cf4010afdccb%22 "HTTP/1.1 200 OK"
+2026-12-01 04:18:45 - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/google-bert/bert-base-uncased/86b5e0934494bd15c9632b12f734a8a67f723594/tokenizer_config.json?%2Fgoogle-bert%2Fbert-base-uncased%2Fresolve%2F86b5e0934494bd15c9632b12f734a8a67f723594%2Ftokenizer_config.json=&etag=%22e5c73d8a50df1f56fb5b0b8002d7cf4010afdccb%22 "HTTP/1.1 200 OK"
+2026-12-01 04:18:45 - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-01 04:18:45 - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-01 04:18:45 - HTTP Request: HEAD https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/vocab.txt "HTTP/1.1 307 Temporary Redirect"
+2026-12-01 04:18:45 - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google-bert/bert-base-uncased/86b5e0934494bd15c9632b12f734a8a67f723594/vocab.txt?%2Fgoogle-bert%2Fbert-base-uncased%2Fresolve%2F86b5e0934494bd15c9632b12f734a8a67f723594%2Fvocab.txt=&etag=%22fb140275c155a9c7c5a3b3e0e77a9e839594a938%22 "HTTP/1.1 200 OK"
+2026-12-01 04:18:45 - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/google-bert/bert-base-uncased/86b5e0934494bd15c9632b12f734a8a67f723594/vocab.txt?%2Fgoogle-bert%2Fbert-base-uncased%2Fresolve%2F86b5e0934494bd15c9632b12f734a8a67f723594%2Fvocab.txt=&etag=%22fb140275c155a9c7c5a3b3e0e77a9e839594a938%22 "HTTP/1.1 200 OK"
+2026-12-01 04:18:46 - HTTP Request: HEAD https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-01 04:18:46 - HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/google-bert/bert-base-uncased/86b5e0934494bd15c9632b12f734a8a67f723594/tokenizer.json?%2Fgoogle-bert%2Fbert-base-uncased%2Fresolve%2F86b5e0934494bd15c9632b12f734a8a67f723594%2Ftokenizer.json=&etag=%22949a6f013d67eb8a5b4b5b46026217b888021b88%22 "HTTP/1.1 200 OK"
+2026-12-01 04:18:46 - HTTP Request: GET https://huggingface.co/api/resolve-cache/models/google-bert/bert-base-uncased/86b5e0934494bd15c9632b12f734a8a67f723594/tokenizer.json?%2Fgoogle-bert%2Fbert-base-uncased%2Fresolve%2F86b5e0934494bd15c9632b12f734a8a67f723594%2Ftokenizer.json=&etag=%22949a6f013d67eb8a5b4b5b46026217b888021b88%22 "HTTP/1.1 200 OK"
+2026-12-01 04:18:46 - HTTP Request: HEAD https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/added_tokens.json "HTTP/1.1 404 Not Found"
+2026-12-01 04:18:46 - HTTP Request: HEAD https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/special_tokens_map.json "HTTP/1.1 404 Not Found"
+2026-12-01 04:18:46 - HTTP Request: HEAD https://huggingface.co/google-bert/bert-base-uncased/resolve/86b5e0934494bd15c9632b12f734a8a67f723594/chat_template.jinja "HTTP/1.1 404 Not Found"
+2026-12-01 04:18:46 - No device provided, using cuda:0
+2026-12-01 04:18:47 - HTTP Request: HEAD https://huggingface.co/datasets/Tevatron/msmarco-passage-corpus/resolve/main/README.md "HTTP/1.1 404 Not Found"
+2026-12-01 04:18:47 - HTTP Request: GET https://huggingface.co/api/datasets/Tevatron/msmarco-passage-corpus "HTTP/1.1 200 OK"
+2026-12-01 04:18:47 - HTTP Request: HEAD https://huggingface.co/datasets/Tevatron/msmarco-passage-corpus/resolve/21a2e1a8c6e7b1747c92f82cd2259a97077dc48d/msmarco-passage-corpus.py "HTTP/1.1 404 Not Found"
+2026-12-01 04:18:48 - HTTP Request: HEAD https://s3.amazonaws.com/datasets.huggingface.co/datasets/datasets/Tevatron/msmarco-passage-corpus/Tevatron/msmarco-passage-corpus.py "HTTP/1.1 404 Not Found"
+2026-12-01 04:18:48 - HTTP Request: HEAD https://huggingface.co/datasets/Tevatron/msmarco-passage-corpus/resolve/21a2e1a8c6e7b1747c92f82cd2259a97077dc48d/README.md "HTTP/1.1 404 Not Found"
+2026-12-01 04:18:49 - HTTP Request: GET https://huggingface.co/api/datasets/Tevatron/msmarco-passage-corpus/revision/21a2e1a8c6e7b1747c92f82cd2259a97077dc48d "HTTP/1.1 200 OK"
+2026-12-01 04:18:49 - HTTP Request: HEAD https://huggingface.co/datasets/Tevatron/msmarco-passage-corpus/resolve/21a2e1a8c6e7b1747c92f82cd2259a97077dc48d/.huggingface.yaml "HTTP/1.1 404 Not Found"
+2026-12-01 04:18:49 - HTTP Request: GET https://datasets-server.huggingface.co/info?dataset=Tevatron/msmarco-passage-corpus "HTTP/1.1 200 OK"
+2026-12-01 04:18:50 - HTTP Request: GET https://huggingface.co/api/datasets/Tevatron/msmarco-passage-corpus/tree/21a2e1a8c6e7b1747c92f82cd2259a97077dc48d/data?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-01 04:18:50 - HTTP Request: GET https://huggingface.co/api/datasets/Tevatron/msmarco-passage-corpus/tree/21a2e1a8c6e7b1747c92f82cd2259a97077dc48d?recursive=false&expand=false "HTTP/1.1 200 OK"
+2026-12-01 04:18:50 - HTTP Request: HEAD https://huggingface.co/datasets/Tevatron/msmarco-passage-corpus/resolve/21a2e1a8c6e7b1747c92f82cd2259a97077dc48d/dataset_infos.json "HTTP/1.1 404 Not Found"
+2026-12-01 04:18:50 - HTTP Request: HEAD https://huggingface.co/datasets/Tevatron/msmarco-passage-corpus/resolve/21a2e1a8c6e7b1747c92f82cd2259a97077dc48d/corpus.jsonl.gz "HTTP/1.1 302 Found"
+2026-12-01 04:18:51 - HTTP Request: GET https://huggingface.co/api/datasets/Tevatron/msmarco-passage-corpus/xet-read-token/21a2e1a8c6e7b1747c92f82cd2259a97077dc48d "HTTP/1.1 200 OK"
+
+Generating train split:   0%|          | 0/8841823 [00:00<?, ? examples/s]
+Generating train split:   1%|          | 53261/8841823 [00:00<00:26, 326179.01 examples/s]
+Generating train split:   1%|          | 106026/8841823 [00:00<00:25, 340965.57 examples/s]
+Generating train split:   2%|▏         | 156861/8841823 [00:00<00:25, 339691.23 examples/s]
+Generating train split:   2%|▏         | 208328/8841823 [00:00<00:25, 343814.82 examples/s]
+Generating train split:   3%|▎         | 259509/8841823 [00:00<00:24, 346378.48 examples/s]
+Generating train split:   4%|▎         | 310046/8841823 [00:00<00:24, 350446.16 examples/s]
+Generating train split:   4%|▍         | 360994/8841823 [00:01<00:24, 351363.06 examples/s]
+Generating train split:   5%|▍         | 411571/8841823 [00:01<00:24, 348974.09 examples/s]
+Generating train split:   5%|▌         | 462421/8841823 [00:01<00:24, 342600.98 examples/s]
+Generating train split:   6%|▌         | 513163/8841823 [00:01<00:24, 345531.34 examples/s]
+Generating train split:   6%|▋         | 564341/8841823 [00:01<00:23, 347438.46 examples/s]
+Generating train split:   7%|▋         | 615537/8841823 [00:01<00:23, 352279.57 examples/s]
+Generating train split:   8%|▊         | 666415/8841823 [00:01<00:23, 355229.28 examples/s]
+Generating train split:   8%|▊         | 717285/8841823 [00:02<00:22, 356561.05 examples/s]
+Generating train split:   9%|▊         | 768184/8841823 [00:02<00:22, 355954.49 examples/s]
+Generating train split:   9%|▉         | 819052/8841823 [00:02<00:22, 357081.87 examples/s]
+Generating train split:  10%|▉         | 869995/8841823 [00:02<00:22, 358201.28 examples/s]
+Generating train split:  10%|█         | 920902/8841823 [00:02<00:22, 357337.34 examples/s]
+Generating train split:  11%|█         | 971492/8841823 [00:02<00:22, 350657.86 examples/s]
+Generating train split:  12%|█▏        | 1022469/8841823 [00:02<00:22, 353661.04 examples/s]
+Generating train split:  12%|█▏        | 1073280/8841823 [00:03<00:21, 355977.67 examples/s]
+Generating train split:  13%|█▎        | 1124084/8841823 [00:03<00:22, 350399.33 examples/s]
+Generating train split:  13%|█▎        | 1174823/8841823 [00:03<00:21, 354216.19 examples/s]
+Generating train split:  14%|█▍        | 1225703/8841823 [00:03<00:21, 356263.06 examples/s]
+Generating train split:  14%|█▍        | 1276889/8841823 [00:03<00:21, 354758.49 examples/s]
+Generating train split:  15%|█▌        | 1327640/8841823 [00:03<00:21, 355901.67 examples/s]
+Generating train split:  16%|█▌        | 1377697/8841823 [00:03<00:20, 356289.35 examples/s]
+Generating train split:  16%|█▌        | 1428478/8841823 [00:04<00:20, 357463.97 examples/s]
+Generating train split:  17%|█▋        | 1479044/8841823 [00:04<00:20, 353931.16 examples/s]
+Generating train split:  17%|█▋        | 1529673/8841823 [00:04<00:20, 356019.78 examples/s]
+Generating train split:  18%|█▊        | 1580349/8841823 [00:04<00:20, 357080.40 examples/s]
+Generating train split:  18%|█▊        | 1631437/8841823 [00:04<00:20, 359479.81 examples/s]
+Generating train split:  19%|█▉        | 1682066/8841823 [00:04<00:19, 359166.77 examples/s]
+Generating train split:  20%|█▉        | 1733009/8841823 [00:04<00:19, 360896.98 examples/s]
+Generating train split:  20%|██        | 1783663/8841823 [00:05<00:19, 362429.13 examples/s]
+Generating train split:  21%|██        | 1834041/8841823 [00:05<00:19, 361210.51 examples/s]
+Generating train split:  21%|██▏       | 1884711/8841823 [00:05<00:19, 356781.08 examples/s]
+Generating train split:  22%|██▏       | 1934787/8841823 [00:05<00:19, 355173.77 examples/s]
+Generating train split:  22%|██▏       | 1985491/8841823 [00:05<00:19, 357663.56 examples/s]
+Generating train split:  23%|██▎       | 2035868/8841823 [00:05<00:18, 359026.79 examples/s]
+Generating train split:  24%|██▎       | 2086410/8841823 [00:05<00:18, 358244.55 examples/s]
+Generating train split:  24%|██▍       | 2136892/8841823 [00:06<00:18, 359990.36 examples/s]
+Generating train split:  25%|██▍       | 2187512/8841823 [00:06<00:18, 360555.17 examples/s]
+Generating train split:  25%|██▌       | 2238024/8841823 [00:06<00:18, 357005.11 examples/s]
+Generating train split:  26%|██▌       | 2289047/8841823 [00:06<00:18, 356192.07 examples/s]
+Generating train split:  26%|██▋       | 2340461/8841823 [00:06<00:18, 354478.68 examples/s]
+Generating train split:  27%|██▋       | 2391332/8841823 [00:06<00:18, 356302.08 examples/s]
+Generating train split:  28%|██▊       | 2442681/8841823 [00:06<00:18, 354746.23 examples/s]
+Generating train split:  28%|██▊       | 2494117/8841823 [00:07<00:18, 349152.07 examples/s]
+Generating train split:  29%|██▉       | 2545020/8841823 [00:07<00:17, 350253.75 examples/s]
+Generating train split:  29%|██▉       | 2595719/8841823 [00:07<00:18, 339659.59 examples/s]
+Generating train split:  30%|██▉       | 2647116/8841823 [00:07<00:17, 344510.13 examples/s]
+Generating train split:  31%|███       | 2698191/8841823 [00:07<00:17, 349129.81 examples/s]
+Generating train split:  31%|███       | 2749157/8841823 [00:07<00:17, 352629.23 examples/s]
+Generating train split:  32%|███▏      | 2800477/8841823 [00:07<00:16, 356831.48 examples/s]
+Generating train split:  32%|███▏      | 2851453/8841823 [00:08<00:16, 357494.50 examples/s]
+Generating train split:  33%|███▎      | 2901689/8841823 [00:08<00:16, 358192.52 examples/s]
+Generating train split:  33%|███▎      | 2952224/8841823 [00:08<00:16, 357729.31 examples/s]
+Generating train split:  34%|███▍      | 3003059/8841823 [00:08<00:16, 354399.87 examples/s]
+Generating train split:  35%|███▍      | 3053941/8841823 [00:08<00:16, 355946.93 examples/s]
+Generating train split:  35%|███▌      | 3103034/8841823 [00:08<00:16, 353897.49 examples/s]
+Generating train split:  36%|███▌      | 3153954/8841823 [00:08<00:15, 356332.58 examples/s]
+Generating train split:  36%|███▌      | 3204849/8841823 [00:09<00:15, 358585.18 examples/s]
+Generating train split:  37%|███▋      | 3255654/8841823 [00:09<00:15, 359969.68 examples/s]
+Generating train split:  37%|███▋      | 3306475/8841823 [00:09<00:15, 360915.30 examples/s]
+Generating train split:  38%|███▊      | 3357452/8841823 [00:09<00:15, 346364.62 examples/s]
+Generating train split:  39%|███▊      | 3408075/8841823 [00:09<00:15, 340990.65 examples/s]
+Generating train split:  39%|███▉      | 3458599/8841823 [00:09<00:15, 339185.12 examples/s]
+Generating train split:  40%|███▉      | 3509304/8841823 [00:09<00:15, 345390.56 examples/s]
+Generating train split:  40%|████      | 3559748/8841823 [00:10<00:15, 349682.65 examples/s]
+Generating train split:  41%|████      | 3610321/8841823 [00:10<00:14, 353301.03 examples/s]
+Generating train split:  41%|████▏     | 3660976/8841823 [00:10<00:14, 356562.70 examples/s]
+Generating train split:  42%|████▏     | 3711652/8841823 [00:10<00:14, 356050.32 examples/s]
+Generating train split:  43%|████▎     | 3762401/8841823 [00:10<00:14, 354835.74 examples/s]
+Generating train split:  43%|████▎     | 3812641/8841823 [00:10<00:14, 355396.92 examples/s]
+Generating train split:  44%|████▎     | 3862927/8841823 [00:10<00:13, 357211.14 examples/s]
+Generating train split:  44%|████▍     | 3913233/8841823 [00:11<00:13, 358528.47 examples/s]
+Generating train split:  45%|████▍     | 3963538/8841823 [00:11<00:13, 358573.42 examples/s]
+Generating train split:  45%|████▌     | 4014185/8841823 [00:11<00:13, 357851.00 examples/s]
+Generating train split:  46%|████▌     | 4064927/8841823 [00:11<00:13, 357794.72 examples/s]
+Generating train split:  47%|████▋     | 4115564/8841823 [00:11<00:13, 346126.65 examples/s]
+Generating train split:  47%|████▋     | 4165893/8841823 [00:11<00:13, 347411.03 examples/s]
+Generating train split:  48%|████▊     | 4216113/8841823 [00:11<00:13, 348677.87 examples/s]
+Generating train split:  48%|████▊     | 4266939/8841823 [00:12<00:13, 344635.63 examples/s]
+Generating train split:  49%|████▉     | 4317528/8841823 [00:12<00:13, 337669.86 examples/s]
+Generating train split:  49%|████▉     | 4368127/8841823 [00:12<00:13, 338132.90 examples/s]
+Generating train split:  50%|████▉     | 4418441/8841823 [00:12<00:13, 338366.33 examples/s]
+Generating train split:  51%|█████     | 4469042/8841823 [00:12<00:13, 330277.54 examples/s]
+Generating train split:  51%|█████     | 4519697/8841823 [00:12<00:12, 333401.99 examples/s]
+Generating train split:  52%|█████▏    | 4570378/8841823 [00:12<00:12, 331927.47 examples/s]
+Generating train split:  52%|█████▏    | 4620945/8841823 [00:13<00:12, 331622.60 examples/s]
+Generating train split:  53%|█████▎    | 4671611/8841823 [00:13<00:12, 337923.54 examples/s]
+Generating train split:  53%|█████▎    | 4722302/8841823 [00:13<00:12, 339127.29 examples/s]
+Generating train split:  54%|█████▍    | 4772745/8841823 [00:13<00:12, 334395.69 examples/s]
+Generating train split:  55%|█████▍    | 4823201/8841823 [00:13<00:12, 332099.49 examples/s]
+Generating train split:  55%|█████▌    | 4873670/8841823 [00:13<00:11, 331057.57 examples/s]
+Generating train split:  56%|█████▌    | 4924310/8841823 [00:14<00:11, 332764.21 examples/s]
+Generating train split:  56%|█████▋    | 4974608/8841823 [00:14<00:11, 334461.36 examples/s]
+Generating train split:  57%|█████▋    | 5025182/8841823 [00:14<00:11, 331882.41 examples/s]
+Generating train split:  57%|█████▋    | 5075704/8841823 [00:14<00:11, 334960.69 examples/s]
+Generating train split:  58%|█████▊    | 5125648/8841823 [00:14<00:11, 336006.95 examples/s]
+Generating train split:  59%|█████▊    | 5176155/8841823 [00:14<00:10, 337920.02 examples/s]
+Generating train split:  59%|█████▉    | 5226542/8841823 [00:14<00:10, 334399.85 examples/s]
+Generating train split:  60%|█████▉    | 5276652/8841823 [00:15<00:10, 334755.85 examples/s]
+Generating train split:  60%|██████    | 5326924/8841823 [00:15<00:10, 331925.18 examples/s]
+Generating train split:  61%|██████    | 5377576/8841823 [00:15<00:10, 331359.32 examples/s]
+Generating train split:  61%|██████▏   | 5428113/8841823 [00:15<00:10, 330138.54 examples/s]
+Generating train split:  62%|██████▏   | 5478148/8841823 [00:15<00:10, 333789.29 examples/s]
+Generating train split:  63%|██████▎   | 5527646/8841823 [00:15<00:09, 331730.18 examples/s]
+Generating train split:  63%|██████▎   | 5576829/8841823 [00:16<00:09, 333801.90 examples/s]
+Generating train split:  64%|██████▎   | 5626167/8841823 [00:16<00:09, 335763.86 examples/s]
+Generating train split:  64%|██████▍   | 5675104/8841823 [00:16<00:09, 334620.78 examples/s]
+Generating train split:  65%|██████▍   | 5724347/8841823 [00:16<00:09, 337901.22 examples/s]
+Generating train split:  65%|██████▌   | 5773909/8841823 [00:16<00:09, 339086.57 examples/s]
+Generating train split:  66%|██████▌   | 5823040/8841823 [00:16<00:09, 334688.25 examples/s]
+Generating train split:  66%|██████▋   | 5872163/8841823 [00:16<00:09, 329685.56 examples/s]
+Generating train split:  67%|██████▋   | 5920833/8841823 [00:17<00:08, 333162.29 examples/s]
+Generating train split:  68%|██████▊   | 5970692/8841823 [00:17<00:08, 331809.43 examples/s]
+Generating train split:  68%|██████▊   | 6019966/8841823 [00:17<00:08, 331050.03 examples/s]
+Generating train split:  69%|██████▊   | 6068784/8841823 [00:17<00:08, 329385.74 examples/s]
+Generating train split:  69%|██████▉   | 6118471/8841823 [00:17<00:08, 332600.52 examples/s]
+Generating train split:  70%|██████▉   | 6165365/8841823 [00:17<00:08, 333170.78 examples/s]
+Generating train split:  70%|███████   | 6207166/8841823 [00:17<00:08, 322425.08 examples/s]
+Generating train split:  71%|███████   | 6248678/8841823 [00:18<00:08, 311106.05 examples/s]
+Generating train split:  71%|███████   | 6289584/8841823 [00:18<00:08, 291524.24 examples/s]
+Generating train split:  72%|███████▏  | 6333500/8841823 [00:18<00:08, 293411.94 examples/s]
+Generating train split:  72%|███████▏  | 6382935/8841823 [00:18<00:08, 291567.20 examples/s]
+Generating train split:  73%|███████▎  | 6432331/8841823 [00:18<00:07, 303618.66 examples/s]
+Generating train split:  73%|███████▎  | 6481453/8841823 [00:18<00:07, 310266.71 examples/s]
+Generating train split:  74%|███████▍  | 6530553/8841823 [00:18<00:07, 315913.45 examples/s]
+Generating train split:  74%|███████▍  | 6579604/8841823 [00:19<00:07, 317320.62 examples/s]
+Generating train split:  75%|███████▍  | 6628952/8841823 [00:19<00:06, 320514.11 examples/s]
+Generating train split:  76%|███████▌  | 6678539/8841823 [00:19<00:06, 319686.30 examples/s]
+Generating train split:  76%|███████▌  | 6727971/8841823 [00:19<00:06, 326128.38 examples/s]
+Generating train split:  77%|███████▋  | 6778226/8841823 [00:19<00:06, 323306.33 examples/s]
+Generating train split:  77%|███████▋  | 6828303/8841823 [00:19<00:06, 325223.50 examples/s]
+Generating train split:  78%|███████▊  | 6878446/8841823 [00:20<00:06, 322750.56 examples/s]
+Generating train split:  78%|███████▊  | 6928821/8841823 [00:20<00:05, 327164.63 examples/s]
+Generating train split:  79%|███████▉  | 6979101/8841823 [00:20<00:05, 326745.25 examples/s]
+Generating train split:  79%|███████▉  | 7029231/8841823 [00:20<00:05, 329426.91 examples/s]
+Generating train split:  80%|████████  | 7079982/8841823 [00:20<00:05, 331372.79 examples/s]
+Generating train split:  81%|████████  | 7134974/8841823 [00:20<00:05, 340617.44 examples/s]
+Generating train split:  81%|████████▏ | 7189248/8841823 [00:20<00:04, 345629.92 examples/s]
+Generating train split:  82%|████████▏ | 7243421/8841823 [00:21<00:04, 343180.07 examples/s]
+Generating train split:  83%|████████▎ | 7297711/8841823 [00:21<00:04, 339800.83 examples/s]
+Generating train split:  83%|████████▎ | 7348312/8841823 [00:21<00:04, 331599.88 examples/s]
+Generating train split:  84%|████████▎ | 7398739/8841823 [00:21<00:04, 332811.22 examples/s]
+Generating train split:  84%|████████▍ | 7450160/8841823 [00:21<00:04, 335701.03 examples/s]
+Generating train split:  85%|████████▍ | 7502073/8841823 [00:21<00:04, 329603.98 examples/s]
+Generating train split:  85%|████████▌ | 7553882/8841823 [00:22<00:03, 329916.88 examples/s]
+Generating train split:  86%|████████▌ | 7605857/8841823 [00:22<00:03, 335434.63 examples/s]
+Generating train split:  87%|████████▋ | 7657483/8841823 [00:22<00:03, 333401.52 examples/s]
+Generating train split:  87%|████████▋ | 7709199/8841823 [00:22<00:03, 330565.46 examples/s]
+Generating train split:  88%|████████▊ | 7761754/8841823 [00:22<00:03, 330909.25 examples/s]
+Generating train split:  88%|████████▊ | 7813869/8841823 [00:22<00:03, 334858.63 examples/s]
+Generating train split:  89%|████████▉ | 7865198/8841823 [00:23<00:03, 322531.56 examples/s]
+Generating train split:  90%|████████▉ | 7917534/8841823 [00:23<00:02, 323544.81 examples/s]
+Generating train split:  90%|█████████ | 7969842/8841823 [00:23<00:02, 324446.74 examples/s]
+Generating train split:  91%|█████████ | 8021104/8841823 [00:23<00:02, 329395.36 examples/s]
+Generating train split:  91%|█████████▏| 8076159/8841823 [00:23<00:02, 340144.62 examples/s]
+Generating train split:  92%|█████████▏| 8130856/8841823 [00:23<00:02, 337806.29 examples/s]
+Generating train split:  93%|█████████▎| 8185232/8841823 [00:23<00:01, 342828.34 examples/s]
+Generating train split:  93%|█████████▎| 8239529/8841823 [00:24<00:01, 340955.32 examples/s]
+Generating train split:  94%|█████████▍| 8290098/8841823 [00:24<00:01, 344819.02 examples/s]
+Generating train split:  94%|█████████▍| 8340144/8841823 [00:24<00:01, 347376.34 examples/s]
+Generating train split:  95%|█████████▍| 8391918/8841823 [00:24<00:01, 353149.95 examples/s]
+Generating train split:  95%|█████████▌| 8443410/8841823 [00:24<00:01, 354921.79 examples/s]
+Generating train split:  96%|█████████▌| 8495132/8841823 [00:24<00:00, 361327.70 examples/s]
+Generating train split:  97%|█████████▋| 8546944/8841823 [00:24<00:00, 360125.59 examples/s]
+Generating train split:  97%|█████████▋| 8598841/8841823 [00:25<00:00, 361499.21 examples/s]
+Generating train split:  98%|█████████▊| 8650687/8841823 [00:25<00:00, 351605.02 examples/s]
+Generating train split:  98%|█████████▊| 8703300/8841823 [00:25<00:00, 343688.49 examples/s]
+Generating train split:  99%|█████████▉| 8755684/8841823 [00:25<00:00, 349174.51 examples/s]
+Generating train split: 100%|█████████▉| 8808060/8841823 [00:25<00:00, 348421.80 examples/s]
+Generating train split: 100%|██████████| 8841823/8841823 [00:25<00:00, 342239.04 examples/s]
+2026-12-01 04:19:30 - The `warmup_ratio` argument is deprecated in Transformers v5+, and will also be removed from Sentence Transformers once support for Transformers v4 is dropped. Since you're using Transformers v5+, please use `warmup_steps` (as a float) to specify the warmup ratio instead.
+2026-12-01 04:19:30 - [RANK 0] Detected kernel version 4.19.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+2026-12-01 04:19:30 - HTTP Request: GET https://huggingface.co/api/datasets/Tevatron/msmarco-passage-corpus "HTTP/1.1 200 OK"
+
+Computing widget examples:   0%|          | 0/1 [00:00<?, ?example/s]
+                                                                     
+
+                                                    
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                      
+
+                                                      
+
+                                                      
+
+                                                      
+
+                                                      
+
+                                                      
+
+                                                      
+
+                                                      
+
+                                                      
+
+                                                      
+
+                                                      
+
+                                                      
+
+                                                      
+
+                                                    
+
+                                                    
+
+                                                      
+
+                                                      
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+{'loss': '21.19', 'grad_norm': '15.13', 'learning_rate': '3.062e-06', 'encoder_mlm': '10.91', 'decoder_mlm': '10.29', 'epoch': '0.002909'}
+{'loss': '16.18', 'grad_norm': '2.166', 'learning_rate': '6.188e-06', 'encoder_mlm': '8.155', 'decoder_mlm': '8.023', 'epoch': '0.005818'}
+{'loss': '14.45', 'grad_norm': '2.143', 'learning_rate': '9.313e-06', 'encoder_mlm': '7.081', 'decoder_mlm': '7.373', 'epoch': '0.008727'}
+{'loss': '13.56', 'grad_norm': '2.417', 'learning_rate': '1.244e-05', 'encoder_mlm': '6.37', 'decoder_mlm': '7.186', 'epoch': '0.01164'}
+{'loss': '12.89', 'grad_norm': '2.735', 'learning_rate': '1.556e-05', 'encoder_mlm': '5.843', 'decoder_mlm': '7.048', 'epoch': '0.01455'}
+{'loss': '12.41', 'grad_norm': '2.928', 'learning_rate': '1.869e-05', 'encoder_mlm': '5.463', 'decoder_mlm': '6.951', 'epoch': '0.01745'}
+{'loss': '11.98', 'grad_norm': '2.674', 'learning_rate': '2.181e-05', 'encoder_mlm': '5.128', 'decoder_mlm': '6.847', 'epoch': '0.02036'}
+{'loss': '11.62', 'grad_norm': '2.98', 'learning_rate': '2.494e-05', 'encoder_mlm': '4.858', 'decoder_mlm': '6.759', 'epoch': '0.02327'}
+{'loss': '11.33', 'grad_norm': '2.946', 'learning_rate': '2.806e-05', 'encoder_mlm': '4.642', 'decoder_mlm': '6.691', 'epoch': '0.02618'}
+{'loss': '11.01', 'grad_norm': '2.784', 'learning_rate': '3.119e-05', 'encoder_mlm': '4.403', 'decoder_mlm': '6.607', 'epoch': '0.02909'}
+{'loss': '10.78', 'grad_norm': '2.995', 'learning_rate': '3.431e-05', 'encoder_mlm': '4.238', 'decoder_mlm': '6.542', 'epoch': '0.032'}
+{'loss': '10.51', 'grad_norm': '3.057', 'learning_rate': '3.744e-05', 'encoder_mlm': '4.04', 'decoder_mlm': '6.468', 'epoch': '0.03491'}
+{'loss': '10.34', 'grad_norm': '2.913', 'learning_rate': '4.056e-05', 'encoder_mlm': '3.912', 'decoder_mlm': '6.431', 'epoch': '0.03782'}
+{'loss': '10.12', 'grad_norm': '3.677', 'learning_rate': '4.369e-05', 'encoder_mlm': '3.765', 'decoder_mlm': '6.355', 'epoch': '0.04073'}
+{'loss': '9.963', 'grad_norm': '3.61', 'learning_rate': '4.681e-05', 'encoder_mlm': '3.647', 'decoder_mlm': '6.316', 'epoch': '0.04364'}
+{'loss': '9.795', 'grad_norm': '3.449', 'learning_rate': '4.994e-05', 'encoder_mlm': '3.546', 'decoder_mlm': '6.249', 'epoch': '0.04654'}
+{'loss': '9.665', 'grad_norm': '3.503', 'learning_rate': '5.306e-05', 'encoder_mlm': '3.45', 'decoder_mlm': '6.215', 'epoch': '0.04945'}
+{'loss': '9.567', 'grad_norm': '3.41', 'learning_rate': '5.619e-05', 'encoder_mlm': '3.387', 'decoder_mlm': '6.181', 'epoch': '0.05236'}
+{'loss': '9.449', 'grad_norm': '3.816', 'learning_rate': '5.931e-05', 'encoder_mlm': '3.317', 'decoder_mlm': '6.132', 'epoch': '0.05527'}
+{'loss': '9.348', 'grad_norm': '3.47', 'learning_rate': '6.244e-05', 'encoder_mlm': '3.245', 'decoder_mlm': '6.103', 'epoch': '0.05818'}
+{'loss': '9.288', 'grad_norm': '3.706', 'learning_rate': '6.556e-05', 'encoder_mlm': '3.22', 'decoder_mlm': '6.068', 'epoch': '0.06109'}
+{'loss': '9.196', 'grad_norm': '3.603', 'learning_rate': '6.869e-05', 'encoder_mlm': '3.154', 'decoder_mlm': '6.042', 'epoch': '0.064'}
+{'loss': '9.129', 'grad_norm': '3.52', 'learning_rate': '7.181e-05', 'encoder_mlm': '3.126', 'decoder_mlm': '6.003', 'epoch': '0.06691'}
+{'loss': '9.084', 'grad_norm': '3.593', 'learning_rate': '7.494e-05', 'encoder_mlm': '3.102', 'decoder_mlm': '5.982', 'epoch': '0.06982'}
+{'loss': '8.951', 'grad_norm': '3.231', 'learning_rate': '7.806e-05', 'encoder_mlm': '3.014', 'decoder_mlm': '5.938', 'epoch': '0.07273'}
+{'loss': '8.869', 'grad_norm': '3.771', 'learning_rate': '8.119e-05', 'encoder_mlm': '2.959', 'decoder_mlm': '5.91', 'epoch': '0.07563'}
+{'loss': '8.88', 'grad_norm': '3.689', 'learning_rate': '8.431e-05', 'encoder_mlm': '2.973', 'decoder_mlm': '5.907', 'epoch': '0.07854'}
+{'loss': '8.819', 'grad_norm': '3.564', 'learning_rate': '8.744e-05', 'encoder_mlm': '2.933', 'decoder_mlm': '5.886', 'epoch': '0.08145'}
+{'loss': '8.788', 'grad_norm': '3.478', 'learning_rate': '9.056e-05', 'encoder_mlm': '2.92', 'decoder_mlm': '5.867', 'epoch': '0.08436'}
+{'loss': '8.73', 'grad_norm': '3.496', 'learning_rate': '9.369e-05', 'encoder_mlm': '2.896', 'decoder_mlm': '5.834', 'epoch': '0.08727'}
+{'loss': '8.7', 'grad_norm': '3.605', 'learning_rate': '9.681e-05', 'encoder_mlm': '2.878', 'decoder_mlm': '5.822', 'epoch': '0.09018'}
+{'loss': '8.692', 'grad_norm': '3.458', 'learning_rate': '9.994e-05', 'encoder_mlm': '2.879', 'decoder_mlm': '5.813', 'epoch': '0.09309'}
+{'loss': '8.633', 'grad_norm': '3.331', 'learning_rate': '9.966e-05', 'encoder_mlm': '2.853', 'decoder_mlm': '5.779', 'epoch': '0.096'}
+{'loss': '8.584', 'grad_norm': '3.675', 'learning_rate': '9.931e-05', 'encoder_mlm': '2.83', 'decoder_mlm': '5.755', 'epoch': '0.09891'}
+{'loss': '8.543', 'grad_norm': '3.441', 'learning_rate': '9.897e-05', 'encoder_mlm': '2.798', 'decoder_mlm': '5.745', 'epoch': '0.1018'}
+{'loss': '8.539', 'grad_norm': '3.681', 'learning_rate': '9.862e-05', 'encoder_mlm': '2.811', 'decoder_mlm': '5.728', 'epoch': '0.1047'}
+{'loss': '8.452', 'grad_norm': '3.61', 'learning_rate': '9.827e-05', 'encoder_mlm': '2.743', 'decoder_mlm': '5.709', 'epoch': '0.1076'}
+{'loss': '8.45', 'grad_norm': '3.268', 'learning_rate': '9.792e-05', 'encoder_mlm': '2.753', 'decoder_mlm': '5.697', 'epoch': '0.1105'}
+{'loss': '8.444', 'grad_norm': '3.711', 'learning_rate': '9.758e-05', 'encoder_mlm': '2.758', 'decoder_mlm': '5.686', 'epoch': '0.1135'}
+{'loss': '8.405', 'grad_norm': '3.649', 'learning_rate': '9.723e-05', 'encoder_mlm': '2.737', 'decoder_mlm': '5.668', 'epoch': '0.1164'}
+{'loss': '8.39', 'grad_norm': '3.642', 'learning_rate': '9.688e-05', 'encoder_mlm': '2.724', 'decoder_mlm': '5.666', 'epoch': '0.1193'}
+{'loss': '8.361', 'grad_norm': '3.742', 'learning_rate': '9.653e-05', 'encoder_mlm': '2.714', 'decoder_mlm': '5.647', 'epoch': '0.1222'}
+{'loss': '8.298', 'grad_norm': '3.385', 'learning_rate': '9.619e-05', 'encoder_mlm': '2.674', 'decoder_mlm': '5.624', 'epoch': '0.1251'}
+{'loss': '8.304', 'grad_norm': '3.67', 'learning_rate': '9.584e-05', 'encoder_mlm': '2.688', 'decoder_mlm': '5.616', 'epoch': '0.128'}
+{'loss': '8.284', 'grad_norm': '3.714', 'learning_rate': '9.549e-05', 'encoder_mlm': '2.683', 'decoder_mlm': '5.601', 'epoch': '0.1309'}
+{'loss': '8.285', 'grad_norm': '3.571', 'learning_rate': '9.515e-05', 'encoder_mlm': '2.683', 'decoder_mlm': '5.601', 'epoch': '0.1338'}
+{'loss': '8.228', 'grad_norm': '3.556', 'learning_rate': '9.48e-05', 'encoder_mlm': '2.648', 'decoder_mlm': '5.58', 'epoch': '0.1367'}
+{'loss': '8.189', 'grad_norm': '3.796', 'learning_rate': '9.445e-05', 'encoder_mlm': '2.633', 'decoder_mlm': '5.556', 'epoch': '0.1396'}
+{'loss': '8.226', 'grad_norm': '3.893', 'learning_rate': '9.41e-05', 'encoder_mlm': '2.649', 'decoder_mlm': '5.577', 'epoch': '0.1425'}
+{'loss': '8.196', 'grad_norm': '3.515', 'learning_rate': '9.376e-05', 'encoder_mlm': '2.653', 'decoder_mlm': '5.543', 'epoch': '0.1455'}
+{'loss': '8.14', 'grad_norm': '3.807', 'learning_rate': '9.341e-05', 'encoder_mlm': '2.597', 'decoder_mlm': '5.543', 'epoch': '0.1484'}
+{'loss': '8.15', 'grad_norm': '3.603', 'learning_rate': '9.306e-05', 'encoder_mlm': '2.623', 'decoder_mlm': '5.527', 'epoch': '0.1513'}
+{'loss': '8.129', 'grad_norm': '3.563', 'learning_rate': '9.272e-05', 'encoder_mlm': '2.609', 'decoder_mlm': '5.52', 'epoch': '0.1542'}
+{'loss': '8.14', 'grad_norm': '3.68', 'learning_rate': '9.237e-05', 'encoder_mlm': '2.629', 'decoder_mlm': '5.511', 'epoch': '0.1571'}
+{'loss': '8.115', 'grad_norm': '3.645', 'learning_rate': '9.202e-05', 'encoder_mlm': '2.609', 'decoder_mlm': '5.506', 'epoch': '0.16'}
+{'loss': '8.083', 'grad_norm': '3.848', 'learning_rate': '9.167e-05', 'encoder_mlm': '2.588', 'decoder_mlm': '5.495', 'epoch': '0.1629'}
+{'loss': '8.064', 'grad_norm': '3.769', 'learning_rate': '9.133e-05', 'encoder_mlm': '2.582', 'decoder_mlm': '5.482', 'epoch': '0.1658'}
+{'loss': '8.016', 'grad_norm': '3.559', 'learning_rate': '9.098e-05', 'encoder_mlm': '2.562', 'decoder_mlm': '5.454', 'epoch': '0.1687'}
+{'loss': '8.04', 'grad_norm': '3.674', 'learning_rate': '9.063e-05', 'encoder_mlm': '2.569', 'decoder_mlm': '5.471', 'epoch': '0.1716'}
+{'loss': '8.071', 'grad_norm': '3.667', 'learning_rate': '9.028e-05', 'encoder_mlm': '2.591', 'decoder_mlm': '5.48', 'epoch': '0.1745'}
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+{'loss': '7.989', 'grad_norm': '3.633', 'learning_rate': '8.994e-05', 'encoder_mlm': '2.544', 'decoder_mlm': '5.445', 'epoch': '0.1774'}
+{'loss': '8.005', 'grad_norm': '3.56', 'learning_rate': '8.959e-05', 'encoder_mlm': '2.559', 'decoder_mlm': '5.446', 'epoch': '0.1804'}
+{'loss': '7.997', 'grad_norm': '3.775', 'learning_rate': '8.924e-05', 'encoder_mlm': '2.561', 'decoder_mlm': '5.436', 'epoch': '0.1833'}
+{'loss': '7.977', 'grad_norm': '3.648', 'learning_rate': '8.89e-05', 'encoder_mlm': '2.547', 'decoder_mlm': '5.43', 'epoch': '0.1862'}
+{'loss': '7.978', 'grad_norm': '3.695', 'learning_rate': '8.855e-05', 'encoder_mlm': '2.553', 'decoder_mlm': '5.426', 'epoch': '0.1891'}
+{'loss': '7.98', 'grad_norm': '3.696', 'learning_rate': '8.82e-05', 'encoder_mlm': '2.565', 'decoder_mlm': '5.415', 'epoch': '0.192'}
+{'loss': '7.942', 'grad_norm': '3.491', 'learning_rate': '8.785e-05', 'encoder_mlm': '2.538', 'decoder_mlm': '5.403', 'epoch': '0.1949'}
+{'loss': '7.935', 'grad_norm': '3.643', 'learning_rate': '8.751e-05', 'encoder_mlm': '2.535', 'decoder_mlm': '5.399', 'epoch': '0.1978'}
+{'loss': '7.914', 'grad_norm': '3.491', 'learning_rate': '8.716e-05', 'encoder_mlm': '2.525', 'decoder_mlm': '5.388', 'epoch': '0.2007'}
+{'loss': '7.893', 'grad_norm': '3.571', 'learning_rate': '8.681e-05', 'encoder_mlm': '2.505', 'decoder_mlm': '5.388', 'epoch': '0.2036'}
+{'loss': '7.926', 'grad_norm': '3.532', 'learning_rate': '8.647e-05', 'encoder_mlm': '2.541', 'decoder_mlm': '5.386', 'epoch': '0.2065'}
+{'loss': '7.92', 'grad_norm': '4.039', 'learning_rate': '8.612e-05', 'encoder_mlm': '2.523', 'decoder_mlm': '5.397', 'epoch': '0.2094'}
+{'loss': '7.887', 'grad_norm': '3.606', 'learning_rate': '8.577e-05', 'encoder_mlm': '2.521', 'decoder_mlm': '5.366', 'epoch': '0.2124'}
+{'loss': '7.869', 'grad_norm': '3.87', 'learning_rate': '8.542e-05', 'encoder_mlm': '2.501', 'decoder_mlm': '5.368', 'epoch': '0.2153'}
+{'loss': '7.841', 'grad_norm': '3.849', 'learning_rate': '8.508e-05', 'encoder_mlm': '2.488', 'decoder_mlm': '5.354', 'epoch': '0.2182'}
+{'loss': '7.848', 'grad_norm': '3.568', 'learning_rate': '8.473e-05', 'encoder_mlm': '2.5', 'decoder_mlm': '5.348', 'epoch': '0.2211'}
+{'loss': '7.848', 'grad_norm': '3.975', 'learning_rate': '8.438e-05', 'encoder_mlm': '2.497', 'decoder_mlm': '5.351', 'epoch': '0.224'}
+{'loss': '7.854', 'grad_norm': '3.688', 'learning_rate': '8.403e-05', 'encoder_mlm': '2.509', 'decoder_mlm': '5.346', 'epoch': '0.2269'}
+{'loss': '7.841', 'grad_norm': '3.751', 'learning_rate': '8.369e-05', 'encoder_mlm': '2.51', 'decoder_mlm': '5.331', 'epoch': '0.2298'}
+{'loss': '7.824', 'grad_norm': '3.617', 'learning_rate': '8.334e-05', 'encoder_mlm': '2.492', 'decoder_mlm': '5.332', 'epoch': '0.2327'}
+{'loss': '7.833', 'grad_norm': '3.927', 'learning_rate': '8.299e-05', 'encoder_mlm': '2.503', 'decoder_mlm': '5.331', 'epoch': '0.2356'}
+{'loss': '7.805', 'grad_norm': '3.774', 'learning_rate': '8.265e-05', 'encoder_mlm': '2.481', 'decoder_mlm': '5.324', 'epoch': '0.2385'}
+{'loss': '7.789', 'grad_norm': '3.7', 'learning_rate': '8.23e-05', 'encoder_mlm': '2.469', 'decoder_mlm': '5.32', 'epoch': '0.2414'}
+{'loss': '7.762', 'grad_norm': '3.761', 'learning_rate': '8.195e-05', 'encoder_mlm': '2.454', 'decoder_mlm': '5.308', 'epoch': '0.2444'}
+{'loss': '7.803', 'grad_norm': '3.867', 'learning_rate': '8.16e-05', 'encoder_mlm': '2.486', 'decoder_mlm': '5.317', 'epoch': '0.2473'}
+{'loss': '7.795', 'grad_norm': '3.981', 'learning_rate': '8.126e-05', 'encoder_mlm': '2.483', 'decoder_mlm': '5.312', 'epoch': '0.2502'}
+{'loss': '7.758', 'grad_norm': '3.748', 'learning_rate': '8.091e-05', 'encoder_mlm': '2.457', 'decoder_mlm': '5.301', 'epoch': '0.2531'}
+{'loss': '7.75', 'grad_norm': '4', 'learning_rate': '8.056e-05', 'encoder_mlm': '2.454', 'decoder_mlm': '5.296', 'epoch': '0.256'}
+{'loss': '7.783', 'grad_norm': '3.773', 'learning_rate': '8.022e-05', 'encoder_mlm': '2.481', 'decoder_mlm': '5.302', 'epoch': '0.2589'}
+{'loss': '7.749', 'grad_norm': '3.929', 'learning_rate': '7.987e-05', 'encoder_mlm': '2.455', 'decoder_mlm': '5.294', 'epoch': '0.2618'}
+{'loss': '7.718', 'grad_norm': '3.846', 'learning_rate': '7.952e-05', 'encoder_mlm': '2.444', 'decoder_mlm': '5.274', 'epoch': '0.2647'}
+{'loss': '7.739', 'grad_norm': '3.739', 'learning_rate': '7.917e-05', 'encoder_mlm': '2.463', 'decoder_mlm': '5.276', 'epoch': '0.2676'}
+{'loss': '7.711', 'grad_norm': '3.455', 'learning_rate': '7.883e-05', 'encoder_mlm': '2.436', 'decoder_mlm': '5.274', 'epoch': '0.2705'}
+{'loss': '7.707', 'grad_norm': '3.79', 'learning_rate': '7.848e-05', 'encoder_mlm': '2.434', 'decoder_mlm': '5.273', 'epoch': '0.2734'}
+{'loss': '7.719', 'grad_norm': '3.596', 'learning_rate': '7.813e-05', 'encoder_mlm': '2.455', 'decoder_mlm': '5.264', 'epoch': '0.2764'}
+{'loss': '7.685', 'grad_norm': '3.56', 'learning_rate': '7.778e-05', 'encoder_mlm': '2.429', 'decoder_mlm': '5.256', 'epoch': '0.2793'}
+{'loss': '7.715', 'grad_norm': '3.716', 'learning_rate': '7.744e-05', 'encoder_mlm': '2.457', 'decoder_mlm': '5.258', 'epoch': '0.2822'}
+{'loss': '7.672', 'grad_norm': '3.588', 'learning_rate': '7.709e-05', 'encoder_mlm': '2.431', 'decoder_mlm': '5.241', 'epoch': '0.2851'}
+{'loss': '7.685', 'grad_norm': '3.477', 'learning_rate': '7.674e-05', 'encoder_mlm': '2.444', 'decoder_mlm': '5.241', 'epoch': '0.288'}
+{'loss': '7.641', 'grad_norm': '3.602', 'learning_rate': '7.64e-05', 'encoder_mlm': '2.414', 'decoder_mlm': '5.228', 'epoch': '0.2909'}
+{'loss': '7.65', 'grad_norm': '3.928', 'learning_rate': '7.605e-05', 'encoder_mlm': '2.418', 'decoder_mlm': '5.232', 'epoch': '0.2938'}
+{'loss': '7.681', 'grad_norm': '3.771', 'learning_rate': '7.57e-05', 'encoder_mlm': '2.444', 'decoder_mlm': '5.237', 'epoch': '0.2967'}
+{'loss': '7.641', 'grad_norm': '3.957', 'learning_rate': '7.535e-05', 'encoder_mlm': '2.411', 'decoder_mlm': '5.23', 'epoch': '0.2996'}
+{'loss': '7.626', 'grad_norm': '3.938', 'learning_rate': '7.501e-05', 'encoder_mlm': '2.408', 'decoder_mlm': '5.218', 'epoch': '0.3025'}
+{'loss': '7.654', 'grad_norm': '3.542', 'learning_rate': '7.466e-05', 'encoder_mlm': '2.424', 'decoder_mlm': '5.23', 'epoch': '0.3054'}
+{'loss': '7.681', 'grad_norm': '3.792', 'learning_rate': '7.431e-05', 'encoder_mlm': '2.448', 'decoder_mlm': '5.233', 'epoch': '0.3084'}
+{'loss': '7.637', 'grad_norm': '3.758', 'learning_rate': '7.397e-05', 'encoder_mlm': '2.416', 'decoder_mlm': '5.221', 'epoch': '0.3113'}
+{'loss': '7.619', 'grad_norm': '3.727', 'learning_rate': '7.362e-05', 'encoder_mlm': '2.405', 'decoder_mlm': '5.215', 'epoch': '0.3142'}
+{'loss': '7.615', 'grad_norm': '3.877', 'learning_rate': '7.327e-05', 'encoder_mlm': '2.404', 'decoder_mlm': '5.211', 'epoch': '0.3171'}
+{'loss': '7.603', 'grad_norm': '3.699', 'learning_rate': '7.292e-05', 'encoder_mlm': '2.398', 'decoder_mlm': '5.205', 'epoch': '0.32'}
+{'loss': '7.61', 'grad_norm': '3.612', 'learning_rate': '7.258e-05', 'encoder_mlm': '2.403', 'decoder_mlm': '5.207', 'epoch': '0.3229'}
+{'loss': '7.607', 'grad_norm': '3.652', 'learning_rate': '7.223e-05', 'encoder_mlm': '2.4', 'decoder_mlm': '5.207', 'epoch': '0.3258'}
+{'loss': '7.585', 'grad_norm': '3.634', 'learning_rate': '7.188e-05', 'encoder_mlm': '2.387', 'decoder_mlm': '5.198', 'epoch': '0.3287'}
+{'loss': '7.615', 'grad_norm': '3.436', 'learning_rate': '7.153e-05', 'encoder_mlm': '2.414', 'decoder_mlm': '5.201', 'epoch': '0.3316'}
+{'loss': '7.585', 'grad_norm': '3.581', 'learning_rate': '7.119e-05', 'encoder_mlm': '2.403', 'decoder_mlm': '5.181', 'epoch': '0.3345'}
+{'loss': '7.585', 'grad_norm': '3.711', 'learning_rate': '7.084e-05', 'encoder_mlm': '2.398', 'decoder_mlm': '5.186', 'epoch': '0.3374'}
+{'loss': '7.576', 'grad_norm': '3.706', 'learning_rate': '7.049e-05', 'encoder_mlm': '2.389', 'decoder_mlm': '5.187', 'epoch': '0.3404'}
+{'loss': '7.533', 'grad_norm': '3.744', 'learning_rate': '7.015e-05', 'encoder_mlm': '2.376', 'decoder_mlm': '5.157', 'epoch': '0.3433'}
+{'loss': '7.569', 'grad_norm': '3.777', 'learning_rate': '6.98e-05', 'encoder_mlm': '2.398', 'decoder_mlm': '5.171', 'epoch': '0.3462'}
+{'loss': '7.533', 'grad_norm': '3.796', 'learning_rate': '6.945e-05', 'encoder_mlm': '2.376', 'decoder_mlm': '5.157', 'epoch': '0.3491'}
+{'loss': '7.548', 'grad_norm': '3.775', 'learning_rate': '6.91e-05', 'encoder_mlm': '2.373', 'decoder_mlm': '5.175', 'epoch': '0.352'}
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+{'loss': '7.544', 'grad_norm': '3.678', 'learning_rate': '6.876e-05', 'encoder_mlm': '2.375', 'decoder_mlm': '5.169', 'epoch': '0.3549'}
+{'loss': '7.533', 'grad_norm': '3.381', 'learning_rate': '6.841e-05', 'encoder_mlm': '2.375', 'decoder_mlm': '5.159', 'epoch': '0.3578'}
+{'loss': '7.497', 'grad_norm': '3.629', 'learning_rate': '6.806e-05', 'encoder_mlm': '2.356', 'decoder_mlm': '5.141', 'epoch': '0.3607'}
+{'loss': '7.561', 'grad_norm': '3.72', 'learning_rate': '6.772e-05', 'encoder_mlm': '2.403', 'decoder_mlm': '5.158', 'epoch': '0.3636'}
+{'loss': '7.542', 'grad_norm': '3.74', 'learning_rate': '6.737e-05', 'encoder_mlm': '2.394', 'decoder_mlm': '5.148', 'epoch': '0.3665'}
+{'loss': '7.508', 'grad_norm': '3.519', 'learning_rate': '6.702e-05', 'encoder_mlm': '2.366', 'decoder_mlm': '5.142', 'epoch': '0.3694'}
+{'loss': '7.539', 'grad_norm': '3.735', 'learning_rate': '6.667e-05', 'encoder_mlm': '2.392', 'decoder_mlm': '5.147', 'epoch': '0.3724'}
+{'loss': '7.524', 'grad_norm': '3.813', 'learning_rate': '6.633e-05', 'encoder_mlm': '2.381', 'decoder_mlm': '5.143', 'epoch': '0.3753'}
+{'loss': '7.518', 'grad_norm': '3.733', 'learning_rate': '6.598e-05', 'encoder_mlm': '2.379', 'decoder_mlm': '5.139', 'epoch': '0.3782'}
+{'loss': '7.456', 'grad_norm': '3.857', 'learning_rate': '6.563e-05', 'encoder_mlm': '2.34', 'decoder_mlm': '5.116', 'epoch': '0.3811'}
+{'loss': '7.467', 'grad_norm': '3.716', 'learning_rate': '6.528e-05', 'encoder_mlm': '2.363', 'decoder_mlm': '5.104', 'epoch': '0.384'}
+{'loss': '7.499', 'grad_norm': '3.641', 'learning_rate': '6.494e-05', 'encoder_mlm': '2.379', 'decoder_mlm': '5.12', 'epoch': '0.3869'}
+{'loss': '7.478', 'grad_norm': '4.07', 'learning_rate': '6.459e-05', 'encoder_mlm': '2.37', 'decoder_mlm': '5.108', 'epoch': '0.3898'}
+{'loss': '7.44', 'grad_norm': '3.685', 'learning_rate': '6.424e-05', 'encoder_mlm': '2.342', 'decoder_mlm': '5.098', 'epoch': '0.3927'}
+{'loss': '7.488', 'grad_norm': '3.837', 'learning_rate': '6.39e-05', 'encoder_mlm': '2.384', 'decoder_mlm': '5.103', 'epoch': '0.3956'}
+{'loss': '7.432', 'grad_norm': '3.625', 'learning_rate': '6.355e-05', 'encoder_mlm': '2.352', 'decoder_mlm': '5.08', 'epoch': '0.3985'}
+{'loss': '7.443', 'grad_norm': '3.584', 'learning_rate': '6.32e-05', 'encoder_mlm': '2.348', 'decoder_mlm': '5.095', 'epoch': '0.4014'}
+{'loss': '7.418', 'grad_norm': '3.863', 'learning_rate': '6.285e-05', 'encoder_mlm': '2.349', 'decoder_mlm': '5.069', 'epoch': '0.4044'}
+{'loss': '7.412', 'grad_norm': '3.865', 'learning_rate': '6.251e-05', 'encoder_mlm': '2.345', 'decoder_mlm': '5.067', 'epoch': '0.4073'}
+{'loss': '7.393', 'grad_norm': '3.745', 'learning_rate': '6.216e-05', 'encoder_mlm': '2.338', 'decoder_mlm': '5.055', 'epoch': '0.4102'}
+{'loss': '7.421', 'grad_norm': '3.622', 'learning_rate': '6.181e-05', 'encoder_mlm': '2.361', 'decoder_mlm': '5.06', 'epoch': '0.4131'}
+{'loss': '7.398', 'grad_norm': '3.849', 'learning_rate': '6.147e-05', 'encoder_mlm': '2.346', 'decoder_mlm': '5.052', 'epoch': '0.416'}
+{'loss': '7.385', 'grad_norm': '3.855', 'learning_rate': '6.112e-05', 'encoder_mlm': '2.346', 'decoder_mlm': '5.039', 'epoch': '0.4189'}
+{'loss': '7.375', 'grad_norm': '3.448', 'learning_rate': '6.077e-05', 'encoder_mlm': '2.347', 'decoder_mlm': '5.028', 'epoch': '0.4218'}
+{'loss': '7.36', 'grad_norm': '3.72', 'learning_rate': '6.042e-05', 'encoder_mlm': '2.329', 'decoder_mlm': '5.031', 'epoch': '0.4247'}
+{'loss': '7.376', 'grad_norm': '3.795', 'learning_rate': '6.008e-05', 'encoder_mlm': '2.345', 'decoder_mlm': '5.03', 'epoch': '0.4276'}
+{'loss': '7.359', 'grad_norm': '3.781', 'learning_rate': '5.973e-05', 'encoder_mlm': '2.335', 'decoder_mlm': '5.024', 'epoch': '0.4305'}
+{'loss': '7.354', 'grad_norm': '3.746', 'learning_rate': '5.938e-05', 'encoder_mlm': '2.353', 'decoder_mlm': '5.001', 'epoch': '0.4334'}
+{'loss': '7.36', 'grad_norm': '3.78', 'learning_rate': '5.903e-05', 'encoder_mlm': '2.349', 'decoder_mlm': '5.011', 'epoch': '0.4364'}
+{'loss': '7.36', 'grad_norm': '4.02', 'learning_rate': '5.869e-05', 'encoder_mlm': '2.345', 'decoder_mlm': '5.014', 'epoch': '0.4393'}
+{'loss': '7.348', 'grad_norm': '3.912', 'learning_rate': '5.834e-05', 'encoder_mlm': '2.343', 'decoder_mlm': '5.004', 'epoch': '0.4422'}
+{'loss': '7.322', 'grad_norm': '3.953', 'learning_rate': '5.799e-05', 'encoder_mlm': '2.333', 'decoder_mlm': '4.989', 'epoch': '0.4451'}
+{'loss': '7.331', 'grad_norm': '3.976', 'learning_rate': '5.765e-05', 'encoder_mlm': '2.345', 'decoder_mlm': '4.986', 'epoch': '0.448'}
+{'loss': '7.314', 'grad_norm': '3.834', 'learning_rate': '5.73e-05', 'encoder_mlm': '2.339', 'decoder_mlm': '4.974', 'epoch': '0.4509'}
+{'loss': '7.294', 'grad_norm': '3.735', 'learning_rate': '5.695e-05', 'encoder_mlm': '2.322', 'decoder_mlm': '4.972', 'epoch': '0.4538'}
+{'loss': '7.299', 'grad_norm': '3.693', 'learning_rate': '5.66e-05', 'encoder_mlm': '2.328', 'decoder_mlm': '4.97', 'epoch': '0.4567'}
+{'loss': '7.286', 'grad_norm': '3.717', 'learning_rate': '5.626e-05', 'encoder_mlm': '2.326', 'decoder_mlm': '4.961', 'epoch': '0.4596'}
+{'loss': '7.311', 'grad_norm': '3.865', 'learning_rate': '5.591e-05', 'encoder_mlm': '2.35', 'decoder_mlm': '4.961', 'epoch': '0.4625'}
+{'loss': '7.265', 'grad_norm': '3.602', 'learning_rate': '5.556e-05', 'encoder_mlm': '2.32', 'decoder_mlm': '4.945', 'epoch': '0.4654'}
+{'loss': '7.273', 'grad_norm': '3.601', 'learning_rate': '5.522e-05', 'encoder_mlm': '2.322', 'decoder_mlm': '4.951', 'epoch': '0.4684'}
+{'loss': '7.223', 'grad_norm': '3.606', 'learning_rate': '5.487e-05', 'encoder_mlm': '2.31', 'decoder_mlm': '4.913', 'epoch': '0.4713'}
+{'loss': '7.243', 'grad_norm': '3.848', 'learning_rate': '5.452e-05', 'encoder_mlm': '2.319', 'decoder_mlm': '4.923', 'epoch': '0.4742'}
+{'loss': '7.217', 'grad_norm': '3.576', 'learning_rate': '5.417e-05', 'encoder_mlm': '2.296', 'decoder_mlm': '4.921', 'epoch': '0.4771'}
+{'loss': '7.23', 'grad_norm': '3.73', 'learning_rate': '5.383e-05', 'encoder_mlm': '2.306', 'decoder_mlm': '4.924', 'epoch': '0.48'}
+{'loss': '7.22', 'grad_norm': '3.904', 'learning_rate': '5.348e-05', 'encoder_mlm': '2.303', 'decoder_mlm': '4.917', 'epoch': '0.4829'}
+{'loss': '7.199', 'grad_norm': '3.614', 'learning_rate': '5.313e-05', 'encoder_mlm': '2.312', 'decoder_mlm': '4.887', 'epoch': '0.4858'}
+{'loss': '7.215', 'grad_norm': '3.778', 'learning_rate': '5.278e-05', 'encoder_mlm': '2.319', 'decoder_mlm': '4.896', 'epoch': '0.4887'}
+{'loss': '7.18', 'grad_norm': '3.69', 'learning_rate': '5.244e-05', 'encoder_mlm': '2.305', 'decoder_mlm': '4.875', 'epoch': '0.4916'}
+{'loss': '7.21', 'grad_norm': '3.699', 'learning_rate': '5.209e-05', 'encoder_mlm': '2.331', 'decoder_mlm': '4.879', 'epoch': '0.4945'}
+{'loss': '7.155', 'grad_norm': '3.489', 'learning_rate': '5.174e-05', 'encoder_mlm': '2.302', 'decoder_mlm': '4.852', 'epoch': '0.4974'}
+{'loss': '7.159', 'grad_norm': '3.757', 'learning_rate': '5.14e-05', 'encoder_mlm': '2.31', 'decoder_mlm': '4.848', 'epoch': '0.5003'}
+{'loss': '7.141', 'grad_norm': '4.213', 'learning_rate': '5.105e-05', 'encoder_mlm': '2.309', 'decoder_mlm': '4.832', 'epoch': '0.5033'}
+{'loss': '7.13', 'grad_norm': '3.77', 'learning_rate': '5.07e-05', 'encoder_mlm': '2.312', 'decoder_mlm': '4.818', 'epoch': '0.5062'}
+{'loss': '7.132', 'grad_norm': '3.673', 'learning_rate': '5.035e-05', 'encoder_mlm': '2.325', 'decoder_mlm': '4.807', 'epoch': '0.5091'}
+{'loss': '7.069', 'grad_norm': '3.737', 'learning_rate': '5.001e-05', 'encoder_mlm': '2.291', 'decoder_mlm': '4.778', 'epoch': '0.512'}
+{'loss': '7.088', 'grad_norm': '3.628', 'learning_rate': '4.966e-05', 'encoder_mlm': '2.305', 'decoder_mlm': '4.782', 'epoch': '0.5149'}
+{'loss': '7.076', 'grad_norm': '3.762', 'learning_rate': '4.931e-05', 'encoder_mlm': '2.306', 'decoder_mlm': '4.769', 'epoch': '0.5178'}
+{'loss': '7.045', 'grad_norm': '3.721', 'learning_rate': '4.897e-05', 'encoder_mlm': '2.303', 'decoder_mlm': '4.741', 'epoch': '0.5207'}
+{'loss': '7.052', 'grad_norm': '4.013', 'learning_rate': '4.862e-05', 'encoder_mlm': '2.319', 'decoder_mlm': '4.733', 'epoch': '0.5236'}
+{'loss': '7.016', 'grad_norm': '3.818', 'learning_rate': '4.827e-05', 'encoder_mlm': '2.304', 'decoder_mlm': '4.712', 'epoch': '0.5265'}
+{'loss': '6.984', 'grad_norm': '3.786', 'learning_rate': '4.792e-05', 'encoder_mlm': '2.28', 'decoder_mlm': '4.704', 'epoch': '0.5294'}
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                    
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+{'loss': '7.035', 'grad_norm': '3.85', 'learning_rate': '4.758e-05', 'encoder_mlm': '2.318', 'decoder_mlm': '4.717', 'epoch': '0.5323'}
+{'loss': '7.002', 'grad_norm': '3.586', 'learning_rate': '4.723e-05', 'encoder_mlm': '2.307', 'decoder_mlm': '4.695', 'epoch': '0.5353'}
+{'loss': '6.983', 'grad_norm': '3.417', 'learning_rate': '4.688e-05', 'encoder_mlm': '2.3', 'decoder_mlm': '4.683', 'epoch': '0.5382'}
+{'loss': '6.979', 'grad_norm': '3.793', 'learning_rate': '4.653e-05', 'encoder_mlm': '2.308', 'decoder_mlm': '4.671', 'epoch': '0.5411'}
+{'loss': '6.945', 'grad_norm': '3.76', 'learning_rate': '4.619e-05', 'encoder_mlm': '2.29', 'decoder_mlm': '4.655', 'epoch': '0.544'}
+{'loss': '6.945', 'grad_norm': '3.782', 'learning_rate': '4.584e-05', 'encoder_mlm': '2.292', 'decoder_mlm': '4.653', 'epoch': '0.5469'}
+{'loss': '6.899', 'grad_norm': '3.855', 'learning_rate': '4.549e-05', 'encoder_mlm': '2.259', 'decoder_mlm': '4.64', 'epoch': '0.5498'}
+{'loss': '6.935', 'grad_norm': '3.813', 'learning_rate': '4.515e-05', 'encoder_mlm': '2.298', 'decoder_mlm': '4.637', 'epoch': '0.5527'}
+{'loss': '6.928', 'grad_norm': '4.56', 'learning_rate': '4.48e-05', 'encoder_mlm': '2.295', 'decoder_mlm': '4.632', 'epoch': '0.5556'}
+{'loss': '6.875', 'grad_norm': '4.28', 'learning_rate': '4.445e-05', 'encoder_mlm': '2.268', 'decoder_mlm': '4.607', 'epoch': '0.5585'}
+{'loss': '6.878', 'grad_norm': '3.784', 'learning_rate': '4.41e-05', 'encoder_mlm': '2.271', 'decoder_mlm': '4.606', 'epoch': '0.5614'}
+{'loss': '6.867', 'grad_norm': '3.726', 'learning_rate': '4.376e-05', 'encoder_mlm': '2.281', 'decoder_mlm': '4.586', 'epoch': '0.5643'}
+{'loss': '6.886', 'grad_norm': '3.87', 'learning_rate': '4.341e-05', 'encoder_mlm': '2.292', 'decoder_mlm': '4.594', 'epoch': '0.5673'}
+{'loss': '6.833', 'grad_norm': '3.863', 'learning_rate': '4.306e-05', 'encoder_mlm': '2.258', 'decoder_mlm': '4.575', 'epoch': '0.5702'}
+{'loss': '6.822', 'grad_norm': '4.174', 'learning_rate': '4.272e-05', 'encoder_mlm': '2.259', 'decoder_mlm': '4.563', 'epoch': '0.5731'}
+{'loss': '6.845', 'grad_norm': '3.641', 'learning_rate': '4.237e-05', 'encoder_mlm': '2.277', 'decoder_mlm': '4.568', 'epoch': '0.576'}
+{'loss': '6.845', 'grad_norm': '4.023', 'learning_rate': '4.202e-05', 'encoder_mlm': '2.284', 'decoder_mlm': '4.561', 'epoch': '0.5789'}
+{'loss': '6.839', 'grad_norm': '3.932', 'learning_rate': '4.167e-05', 'encoder_mlm': '2.278', 'decoder_mlm': '4.561', 'epoch': '0.5818'}
+{'loss': '6.801', 'grad_norm': '3.789', 'learning_rate': '4.133e-05', 'encoder_mlm': '2.264', 'decoder_mlm': '4.537', 'epoch': '0.5847'}
+{'loss': '6.814', 'grad_norm': '4.092', 'learning_rate': '4.098e-05', 'encoder_mlm': '2.275', 'decoder_mlm': '4.539', 'epoch': '0.5876'}
+{'loss': '6.781', 'grad_norm': '3.646', 'learning_rate': '4.063e-05', 'encoder_mlm': '2.256', 'decoder_mlm': '4.524', 'epoch': '0.5905'}
+{'loss': '6.826', 'grad_norm': '4.271', 'learning_rate': '4.028e-05', 'encoder_mlm': '2.287', 'decoder_mlm': '4.539', 'epoch': '0.5934'}
+{'loss': '6.777', 'grad_norm': '3.646', 'learning_rate': '3.994e-05', 'encoder_mlm': '2.259', 'decoder_mlm': '4.519', 'epoch': '0.5963'}
+{'loss': '6.768', 'grad_norm': '3.697', 'learning_rate': '3.959e-05', 'encoder_mlm': '2.259', 'decoder_mlm': '4.509', 'epoch': '0.5993'}
+{'loss': '6.75', 'grad_norm': '3.759', 'learning_rate': '3.924e-05', 'encoder_mlm': '2.245', 'decoder_mlm': '4.505', 'epoch': '0.6022'}
+{'loss': '6.783', 'grad_norm': '3.811', 'learning_rate': '3.89e-05', 'encoder_mlm': '2.281', 'decoder_mlm': '4.502', 'epoch': '0.6051'}
+{'loss': '6.836', 'grad_norm': '3.831', 'learning_rate': '3.855e-05', 'encoder_mlm': '2.312', 'decoder_mlm': '4.524', 'epoch': '0.608'}
+{'loss': '6.775', 'grad_norm': '3.555', 'learning_rate': '3.82e-05', 'encoder_mlm': '2.271', 'decoder_mlm': '4.505', 'epoch': '0.6109'}
+{'loss': '6.759', 'grad_norm': '3.702', 'learning_rate': '3.785e-05', 'encoder_mlm': '2.268', 'decoder_mlm': '4.491', 'epoch': '0.6138'}
+{'loss': '6.768', 'grad_norm': '4.089', 'learning_rate': '3.751e-05', 'encoder_mlm': '2.275', 'decoder_mlm': '4.494', 'epoch': '0.6167'}
+{'loss': '6.735', 'grad_norm': '4.437', 'learning_rate': '3.716e-05', 'encoder_mlm': '2.257', 'decoder_mlm': '4.478', 'epoch': '0.6196'}
+{'loss': '6.746', 'grad_norm': '3.939', 'learning_rate': '3.681e-05', 'encoder_mlm': '2.271', 'decoder_mlm': '4.475', 'epoch': '0.6225'}
+{'loss': '6.748', 'grad_norm': '4.003', 'learning_rate': '3.647e-05', 'encoder_mlm': '2.275', 'decoder_mlm': '4.473', 'epoch': '0.6254'}
+{'loss': '6.742', 'grad_norm': '3.804', 'learning_rate': '3.612e-05', 'encoder_mlm': '2.268', 'decoder_mlm': '4.474', 'epoch': '0.6283'}
+{'loss': '6.703', 'grad_norm': '3.564', 'learning_rate': '3.577e-05', 'encoder_mlm': '2.244', 'decoder_mlm': '4.46', 'epoch': '0.6313'}
+{'loss': '6.693', 'grad_norm': '3.713', 'learning_rate': '3.542e-05', 'encoder_mlm': '2.237', 'decoder_mlm': '4.456', 'epoch': '0.6342'}
+{'loss': '6.733', 'grad_norm': '4.033', 'learning_rate': '3.508e-05', 'encoder_mlm': '2.276', 'decoder_mlm': '4.457', 'epoch': '0.6371'}
+{'loss': '6.708', 'grad_norm': '4.004', 'learning_rate': '3.473e-05', 'encoder_mlm': '2.263', 'decoder_mlm': '4.445', 'epoch': '0.64'}
+{'loss': '6.681', 'grad_norm': '3.8', 'learning_rate': '3.438e-05', 'encoder_mlm': '2.25', 'decoder_mlm': '4.431', 'epoch': '0.6429'}
+{'loss': '6.641', 'grad_norm': '3.818', 'learning_rate': '3.403e-05', 'encoder_mlm': '2.217', 'decoder_mlm': '4.424', 'epoch': '0.6458'}
+{'loss': '6.719', 'grad_norm': '3.67', 'learning_rate': '3.369e-05', 'encoder_mlm': '2.266', 'decoder_mlm': '4.453', 'epoch': '0.6487'}
+{'loss': '6.695', 'grad_norm': '3.702', 'learning_rate': '3.334e-05', 'encoder_mlm': '2.261', 'decoder_mlm': '4.434', 'epoch': '0.6516'}
+{'loss': '6.649', 'grad_norm': '4.024', 'learning_rate': '3.299e-05', 'encoder_mlm': '2.224', 'decoder_mlm': '4.425', 'epoch': '0.6545'}
+{'loss': '6.642', 'grad_norm': '3.666', 'learning_rate': '3.265e-05', 'encoder_mlm': '2.227', 'decoder_mlm': '4.415', 'epoch': '0.6574'}
+{'loss': '6.683', 'grad_norm': '3.648', 'learning_rate': '3.23e-05', 'encoder_mlm': '2.252', 'decoder_mlm': '4.432', 'epoch': '0.6603'}
+{'loss': '6.646', 'grad_norm': '3.716', 'learning_rate': '3.195e-05', 'encoder_mlm': '2.238', 'decoder_mlm': '4.408', 'epoch': '0.6633'}
+{'loss': '6.68', 'grad_norm': '4.323', 'learning_rate': '3.16e-05', 'encoder_mlm': '2.263', 'decoder_mlm': '4.417', 'epoch': '0.6662'}
+{'loss': '6.654', 'grad_norm': '3.71', 'learning_rate': '3.126e-05', 'encoder_mlm': '2.242', 'decoder_mlm': '4.412', 'epoch': '0.6691'}
+{'loss': '6.633', 'grad_norm': '3.721', 'learning_rate': '3.091e-05', 'encoder_mlm': '2.225', 'decoder_mlm': '4.408', 'epoch': '0.672'}
+{'loss': '6.686', 'grad_norm': '3.73', 'learning_rate': '3.056e-05', 'encoder_mlm': '2.267', 'decoder_mlm': '4.418', 'epoch': '0.6749'}
+{'loss': '6.663', 'grad_norm': '3.765', 'learning_rate': '3.022e-05', 'encoder_mlm': '2.251', 'decoder_mlm': '4.412', 'epoch': '0.6778'}
+{'loss': '6.636', 'grad_norm': '3.863', 'learning_rate': '2.987e-05', 'encoder_mlm': '2.232', 'decoder_mlm': '4.404', 'epoch': '0.6807'}
+{'loss': '6.604', 'grad_norm': '3.682', 'learning_rate': '2.952e-05', 'encoder_mlm': '2.216', 'decoder_mlm': '4.388', 'epoch': '0.6836'}
+{'loss': '6.645', 'grad_norm': '3.846', 'learning_rate': '2.917e-05', 'encoder_mlm': '2.247', 'decoder_mlm': '4.398', 'epoch': '0.6865'}
+{'loss': '6.641', 'grad_norm': '3.867', 'learning_rate': '2.883e-05', 'encoder_mlm': '2.252', 'decoder_mlm': '4.389', 'epoch': '0.6894'}
+{'loss': '6.607', 'grad_norm': '3.795', 'learning_rate': '2.848e-05', 'encoder_mlm': '2.229', 'decoder_mlm': '4.378', 'epoch': '0.6923'}
+{'loss': '6.6', 'grad_norm': '3.587', 'learning_rate': '2.813e-05', 'encoder_mlm': '2.226', 'decoder_mlm': '4.374', 'epoch': '0.6953'}
+{'loss': '6.642', 'grad_norm': '3.723', 'learning_rate': '2.778e-05', 'encoder_mlm': '2.248', 'decoder_mlm': '4.393', 'epoch': '0.6982'}
+{'loss': '6.619', 'grad_norm': '3.685', 'learning_rate': '2.744e-05', 'encoder_mlm': '2.233', 'decoder_mlm': '4.385', 'epoch': '0.7011'}
+{'loss': '6.627', 'grad_norm': '3.646', 'learning_rate': '2.709e-05', 'encoder_mlm': '2.246', 'decoder_mlm': '4.381', 'epoch': '0.704'}
+{'loss': '6.645', 'grad_norm': '3.783', 'learning_rate': '2.674e-05', 'encoder_mlm': '2.261', 'decoder_mlm': '4.383', 'epoch': '0.7069'}
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                     
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+{'loss': '6.565', 'grad_norm': '3.904', 'learning_rate': '2.64e-05', 'encoder_mlm': '2.211', 'decoder_mlm': '4.354', 'epoch': '0.7098'}
+{'loss': '6.604', 'grad_norm': '3.586', 'learning_rate': '2.605e-05', 'encoder_mlm': '2.239', 'decoder_mlm': '4.366', 'epoch': '0.7127'}
+{'loss': '6.606', 'grad_norm': '3.567', 'learning_rate': '2.57e-05', 'encoder_mlm': '2.241', 'decoder_mlm': '4.365', 'epoch': '0.7156'}
+{'loss': '6.585', 'grad_norm': '3.883', 'learning_rate': '2.535e-05', 'encoder_mlm': '2.227', 'decoder_mlm': '4.358', 'epoch': '0.7185'}
+{'loss': '6.572', 'grad_norm': '3.447', 'learning_rate': '2.501e-05', 'encoder_mlm': '2.216', 'decoder_mlm': '4.356', 'epoch': '0.7214'}
+{'loss': '6.575', 'grad_norm': '3.847', 'learning_rate': '2.466e-05', 'encoder_mlm': '2.222', 'decoder_mlm': '4.354', 'epoch': '0.7243'}
+{'loss': '6.576', 'grad_norm': '3.796', 'learning_rate': '2.431e-05', 'encoder_mlm': '2.22', 'decoder_mlm': '4.355', 'epoch': '0.7273'}
+{'loss': '6.567', 'grad_norm': '3.549', 'learning_rate': '2.397e-05', 'encoder_mlm': '2.211', 'decoder_mlm': '4.355', 'epoch': '0.7302'}
+{'loss': '6.57', 'grad_norm': '4.06', 'learning_rate': '2.362e-05', 'encoder_mlm': '2.216', 'decoder_mlm': '4.354', 'epoch': '0.7331'}
+{'loss': '6.546', 'grad_norm': '3.644', 'learning_rate': '2.327e-05', 'encoder_mlm': '2.209', 'decoder_mlm': '4.337', 'epoch': '0.736'}
+{'loss': '6.588', 'grad_norm': '3.643', 'learning_rate': '2.292e-05', 'encoder_mlm': '2.245', 'decoder_mlm': '4.343', 'epoch': '0.7389'}
+{'loss': '6.568', 'grad_norm': '3.492', 'learning_rate': '2.258e-05', 'encoder_mlm': '2.226', 'decoder_mlm': '4.341', 'epoch': '0.7418'}
+{'loss': '6.546', 'grad_norm': '3.858', 'learning_rate': '2.223e-05', 'encoder_mlm': '2.207', 'decoder_mlm': '4.339', 'epoch': '0.7447'}
+{'loss': '6.542', 'grad_norm': '3.64', 'learning_rate': '2.188e-05', 'encoder_mlm': '2.212', 'decoder_mlm': '4.33', 'epoch': '0.7476'}
+{'loss': '6.575', 'grad_norm': '3.713', 'learning_rate': '2.153e-05', 'encoder_mlm': '2.23', 'decoder_mlm': '4.345', 'epoch': '0.7505'}
+{'loss': '6.547', 'grad_norm': '3.574', 'learning_rate': '2.119e-05', 'encoder_mlm': '2.213', 'decoder_mlm': '4.334', 'epoch': '0.7534'}
+{'loss': '6.552', 'grad_norm': '3.747', 'learning_rate': '2.084e-05', 'encoder_mlm': '2.222', 'decoder_mlm': '4.33', 'epoch': '0.7563'}
+{'loss': '6.568', 'grad_norm': '3.678', 'learning_rate': '2.049e-05', 'encoder_mlm': '2.228', 'decoder_mlm': '4.341', 'epoch': '0.7593'}
+{'loss': '6.587', 'grad_norm': '3.934', 'learning_rate': '2.015e-05', 'encoder_mlm': '2.244', 'decoder_mlm': '4.344', 'epoch': '0.7622'}
+{'loss': '6.539', 'grad_norm': '3.942', 'learning_rate': '1.98e-05', 'encoder_mlm': '2.215', 'decoder_mlm': '4.324', 'epoch': '0.7651'}
+{'loss': '6.523', 'grad_norm': '3.479', 'learning_rate': '1.945e-05', 'encoder_mlm': '2.209', 'decoder_mlm': '4.314', 'epoch': '0.768'}
+{'loss': '6.546', 'grad_norm': '3.507', 'learning_rate': '1.91e-05', 'encoder_mlm': '2.223', 'decoder_mlm': '4.322', 'epoch': '0.7709'}
+{'loss': '6.498', 'grad_norm': '3.761', 'learning_rate': '1.876e-05', 'encoder_mlm': '2.185', 'decoder_mlm': '4.313', 'epoch': '0.7738'}
+{'loss': '6.499', 'grad_norm': '3.56', 'learning_rate': '1.841e-05', 'encoder_mlm': '2.194', 'decoder_mlm': '4.305', 'epoch': '0.7767'}
+{'loss': '6.533', 'grad_norm': '3.613', 'learning_rate': '1.806e-05', 'encoder_mlm': '2.216', 'decoder_mlm': '4.317', 'epoch': '0.7796'}
+{'loss': '6.546', 'grad_norm': '3.635', 'learning_rate': '1.772e-05', 'encoder_mlm': '2.226', 'decoder_mlm': '4.32', 'epoch': '0.7825'}
+{'loss': '6.525', 'grad_norm': '3.829', 'learning_rate': '1.737e-05', 'encoder_mlm': '2.209', 'decoder_mlm': '4.316', 'epoch': '0.7854'}
+{'loss': '6.488', 'grad_norm': '3.525', 'learning_rate': '1.702e-05', 'encoder_mlm': '2.183', 'decoder_mlm': '4.305', 'epoch': '0.7883'}
+{'loss': '6.521', 'grad_norm': '3.598', 'learning_rate': '1.667e-05', 'encoder_mlm': '2.211', 'decoder_mlm': '4.31', 'epoch': '0.7912'}
+{'loss': '6.5', 'grad_norm': '3.444', 'learning_rate': '1.633e-05', 'encoder_mlm': '2.198', 'decoder_mlm': '4.302', 'epoch': '0.7942'}
+{'loss': '6.514', 'grad_norm': '3.584', 'learning_rate': '1.598e-05', 'encoder_mlm': '2.213', 'decoder_mlm': '4.301', 'epoch': '0.7971'}
+{'loss': '6.489', 'grad_norm': '3.561', 'learning_rate': '1.563e-05', 'encoder_mlm': '2.187', 'decoder_mlm': '4.303', 'epoch': '0.8'}
+{'loss': '6.534', 'grad_norm': '3.58', 'learning_rate': '1.528e-05', 'encoder_mlm': '2.229', 'decoder_mlm': '4.306', 'epoch': '0.8029'}
+{'loss': '6.54', 'grad_norm': '3.574', 'learning_rate': '1.494e-05', 'encoder_mlm': '2.229', 'decoder_mlm': '4.311', 'epoch': '0.8058'}
+{'loss': '6.491', 'grad_norm': '3.828', 'learning_rate': '1.459e-05', 'encoder_mlm': '2.195', 'decoder_mlm': '4.296', 'epoch': '0.8087'}
+{'loss': '6.494', 'grad_norm': '3.528', 'learning_rate': '1.424e-05', 'encoder_mlm': '2.2', 'decoder_mlm': '4.294', 'epoch': '0.8116'}
+{'loss': '6.512', 'grad_norm': '3.711', 'learning_rate': '1.39e-05', 'encoder_mlm': '2.208', 'decoder_mlm': '4.304', 'epoch': '0.8145'}
+{'loss': '6.514', 'grad_norm': '3.619', 'learning_rate': '1.355e-05', 'encoder_mlm': '2.211', 'decoder_mlm': '4.303', 'epoch': '0.8174'}
+{'loss': '6.482', 'grad_norm': '3.515', 'learning_rate': '1.32e-05', 'encoder_mlm': '2.194', 'decoder_mlm': '4.288', 'epoch': '0.8203'}
+{'loss': '6.485', 'grad_norm': '3.387', 'learning_rate': '1.285e-05', 'encoder_mlm': '2.197', 'decoder_mlm': '4.287', 'epoch': '0.8232'}
+{'loss': '6.47', 'grad_norm': '3.602', 'learning_rate': '1.251e-05', 'encoder_mlm': '2.185', 'decoder_mlm': '4.285', 'epoch': '0.8262'}
+{'loss': '6.492', 'grad_norm': '3.667', 'learning_rate': '1.216e-05', 'encoder_mlm': '2.2', 'decoder_mlm': '4.292', 'epoch': '0.8291'}
+{'loss': '6.492', 'grad_norm': '3.517', 'learning_rate': '1.181e-05', 'encoder_mlm': '2.206', 'decoder_mlm': '4.286', 'epoch': '0.832'}
+{'loss': '6.495', 'grad_norm': '3.685', 'learning_rate': '1.147e-05', 'encoder_mlm': '2.209', 'decoder_mlm': '4.286', 'epoch': '0.8349'}
+{'loss': '6.502', 'grad_norm': '3.841', 'learning_rate': '1.112e-05', 'encoder_mlm': '2.214', 'decoder_mlm': '4.287', 'epoch': '0.8378'}
+{'loss': '6.49', 'grad_norm': '3.604', 'learning_rate': '1.077e-05', 'encoder_mlm': '2.203', 'decoder_mlm': '4.287', 'epoch': '0.8407'}
+{'loss': '6.455', 'grad_norm': '3.343', 'learning_rate': '1.042e-05', 'encoder_mlm': '2.182', 'decoder_mlm': '4.274', 'epoch': '0.8436'}
+{'loss': '6.488', 'grad_norm': '3.61', 'learning_rate': '1.008e-05', 'encoder_mlm': '2.21', 'decoder_mlm': '4.278', 'epoch': '0.8465'}
+{'loss': '6.488', 'grad_norm': '3.358', 'learning_rate': '9.729e-06', 'encoder_mlm': '2.214', 'decoder_mlm': '4.274', 'epoch': '0.8494'}
+{'loss': '6.479', 'grad_norm': '3.595', 'learning_rate': '9.382e-06', 'encoder_mlm': '2.203', 'decoder_mlm': '4.276', 'epoch': '0.8523'}
+{'loss': '6.497', 'grad_norm': '3.394', 'learning_rate': '9.035e-06', 'encoder_mlm': '2.217', 'decoder_mlm': '4.28', 'epoch': '0.8552'}
+{'loss': '6.48', 'grad_norm': '3.763', 'learning_rate': '8.687e-06', 'encoder_mlm': '2.203', 'decoder_mlm': '4.277', 'epoch': '0.8582'}
+{'loss': '6.476', 'grad_norm': '3.449', 'learning_rate': '8.34e-06', 'encoder_mlm': '2.207', 'decoder_mlm': '4.269', 'epoch': '0.8611'}
+{'loss': '6.466', 'grad_norm': '3.609', 'learning_rate': '7.993e-06', 'encoder_mlm': '2.196', 'decoder_mlm': '4.27', 'epoch': '0.864'}
+{'loss': '6.466', 'grad_norm': '3.835', 'learning_rate': '7.646e-06', 'encoder_mlm': '2.194', 'decoder_mlm': '4.272', 'epoch': '0.8669'}
+{'loss': '6.484', 'grad_norm': '3.54', 'learning_rate': '7.299e-06', 'encoder_mlm': '2.207', 'decoder_mlm': '4.277', 'epoch': '0.8698'}
+{'loss': '6.5', 'grad_norm': '3.732', 'learning_rate': '6.951e-06', 'encoder_mlm': '2.224', 'decoder_mlm': '4.277', 'epoch': '0.8727'}
+{'loss': '6.494', 'grad_norm': '3.525', 'learning_rate': '6.604e-06', 'encoder_mlm': '2.215', 'decoder_mlm': '4.278', 'epoch': '0.8756'}
+{'loss': '6.494', 'grad_norm': '3.449', 'learning_rate': '6.257e-06', 'encoder_mlm': '2.214', 'decoder_mlm': '4.279', 'epoch': '0.8785'}
+{'loss': '6.495', 'grad_norm': '3.522', 'learning_rate': '5.91e-06', 'encoder_mlm': '2.218', 'decoder_mlm': '4.277', 'epoch': '0.8814'}
+{'loss': '6.457', 'grad_norm': '3.334', 'learning_rate': '5.563e-06', 'encoder_mlm': '2.198', 'decoder_mlm': '4.259', 'epoch': '0.8843'}
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+                                                       
+
+2026-12-01 05:25:58 - Saving model to /out/bert_retromae16k/final
+
+{'loss': '6.444', 'grad_norm': '3.343', 'learning_rate': '5.215e-06', 'encoder_mlm': '2.189', 'decoder_mlm': '4.254', 'epoch': '0.8872'}
+{'loss': '6.464', 'grad_norm': '3.628', 'learning_rate': '4.868e-06', 'encoder_mlm': '2.193', 'decoder_mlm': '4.271', 'epoch': '0.8902'}
+{'loss': '6.491', 'grad_norm': '3.612', 'learning_rate': '4.521e-06', 'encoder_mlm': '2.223', 'decoder_mlm': '4.267', 'epoch': '0.8931'}
+{'loss': '6.486', 'grad_norm': '3.414', 'learning_rate': '4.174e-06', 'encoder_mlm': '2.212', 'decoder_mlm': '4.274', 'epoch': '0.896'}
+{'loss': '6.464', 'grad_norm': '3.445', 'learning_rate': '3.826e-06', 'encoder_mlm': '2.203', 'decoder_mlm': '4.261', 'epoch': '0.8989'}
+{'loss': '6.47', 'grad_norm': '3.564', 'learning_rate': '3.479e-06', 'encoder_mlm': '2.198', 'decoder_mlm': '4.272', 'epoch': '0.9018'}
+{'loss': '6.462', 'grad_norm': '3.376', 'learning_rate': '3.132e-06', 'encoder_mlm': '2.198', 'decoder_mlm': '4.263', 'epoch': '0.9047'}
+{'loss': '6.45', 'grad_norm': '3.459', 'learning_rate': '2.785e-06', 'encoder_mlm': '2.192', 'decoder_mlm': '4.258', 'epoch': '0.9076'}
+{'loss': '6.454', 'grad_norm': '3.364', 'learning_rate': '2.438e-06', 'encoder_mlm': '2.19', 'decoder_mlm': '4.264', 'epoch': '0.9105'}
+{'loss': '6.487', 'grad_norm': '3.481', 'learning_rate': '2.09e-06', 'encoder_mlm': '2.215', 'decoder_mlm': '4.272', 'epoch': '0.9134'}
+{'loss': '6.45', 'grad_norm': '3.468', 'learning_rate': '1.743e-06', 'encoder_mlm': '2.196', 'decoder_mlm': '4.254', 'epoch': '0.9163'}
+{'loss': '6.442', 'grad_norm': '3.412', 'learning_rate': '1.396e-06', 'encoder_mlm': '2.182', 'decoder_mlm': '4.26', 'epoch': '0.9192'}
+{'loss': '6.421', 'grad_norm': '3.43', 'learning_rate': '1.049e-06', 'encoder_mlm': '2.173', 'decoder_mlm': '4.248', 'epoch': '0.9222'}
+{'loss': '6.442', 'grad_norm': '3.324', 'learning_rate': '7.014e-07', 'encoder_mlm': '2.186', 'decoder_mlm': '4.257', 'epoch': '0.9251'}
+{'loss': '6.479', 'grad_norm': '3.348', 'learning_rate': '3.542e-07', 'encoder_mlm': '2.214', 'decoder_mlm': '4.265', 'epoch': '0.928'}
+{'loss': '6.462', 'grad_norm': '3.497', 'learning_rate': '6.944e-09', 'encoder_mlm': '2.205', 'decoder_mlm': '4.258', 'epoch': '0.9309'}
+{'train_runtime': '3987', 'train_samples_per_second': '513.6', 'train_steps_per_second': '4.013', 'train_loss': '7.525', 'epoch': '0.9309'}
+
+2026-12-01 05:25:59 - HTTP Request: GET https://huggingface.co/api/models/google-bert/bert-base-uncased "HTTP/1.1 200 OK"
+>> python /repo/finetune_eval.py /out/bert_retromae16k/final /out/bert_retromae16k_zs --zero_shot --recipe none
+
+
+
+
+Generating NanoClimateFEVER split:   0%|          | 0/3408 [00:00<?, ? examples/s][A
+Generating NanoClimateFEVER split: 100%|██████████| 3408/3408 [00:00<00:00, 158810.20 examples/s]
+
+
+Generating NanoDBPedia split:   0%|          | 0/6045 [00:00<?, ? examples/s][A
+Generating NanoDBPedia split: 100%|██████████| 6045/6045 [00:00<00:00, 636042.64 examples/s]
+
+
+Generating NanoFEVER split:   0%|          | 0/4996 [00:00<?, ? examples/s][A
+Generating NanoFEVER split: 100%|██████████| 4996/4996 [00:00<00:00, 252439.41 examples/s]
+
+
+Generating NanoFiQA2018 split:   0%|          | 0/4598 [00:00<?, ? examples/s][A
+Generating NanoFiQA2018 split: 100%|██████████| 4598/4598 [00:00<00:00, 356404.61 examples/s]
+
+
+Generating NanoHotpotQA split:   0%|          | 0/5090 [00:00<?, ? examples/s][A
+Generating NanoHotpotQA split: 100%|██████████| 5090/5090 [00:00<00:00, 732409.60 examples/s]
+
+
+Generating NanoMSMARCO split:   0%|          | 0/5043 [00:00<?, ? examples/s][A
+Generating NanoMSMARCO split: 100%|██████████| 5043/5043 [00:00<00:00, 869409.97 examples/s]
+
+
+Generating NanoNFCorpus split:   0%|          | 0/2953 [00:00<?, ? examples/s][A
+Generating NanoNFCorpus split: 100%|██████████| 2953/2953 [00:00<00:00, 225220.56 examples/s]
+
+
+Generating NanoNQ split:   0%|          | 0/5035 [00:00<?, ? examples/s][A
+Generating NanoNQ split: 100%|██████████| 5035/5035 [00:00<00:00, 536229.35 examples/s]
+
+
+Generating NanoQuoraRetrieval split:   0%|          | 0/5046 [00:00<?, ? examples/s][A
+Generating NanoQuoraRetrieval split: 100%|██████████| 5046/5046 [00:00<00:00, 1814044.57 examples/s]
+
+
+Generating NanoSCIDOCS split:   0%|          | 0/2210 [00:00<?, ? examples/s][A
+Generating NanoSCIDOCS split: 100%|██████████| 2210/2210 [00:00<00:00, 329825.36 examples/s]
+
+
+Generating NanoArguAna split:   0%|          | 0/3635 [00:00<?, ? examples/s][A
+Generating NanoArguAna split: 100%|██████████| 3635/3635 [00:00<00:00, 355134.87 examples/s]
+
+
+Generating NanoSciFact split:   0%|          | 0/2919 [00:00<?, ? examples/s][A
+Generating NanoSciFact split: 100%|██████████| 2919/2919 [00:00<00:00, 241116.52 examples/s]
+
+
+Generating NanoTouche2020 split:   0%|          | 0/5745 [00:00<?, ? examples/s][A
+Generating NanoTouche2020 split: 100%|██████████| 5745/5745 [00:00<00:00, 153240.34 examples/s]
+
+
+Generating NanoClimateFEVER split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoClimateFEVER split: 100%|██████████| 50/50 [00:00<00:00, 8466.84 examples/s]
+
+
+Generating NanoDBPedia split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoDBPedia split: 100%|██████████| 50/50 [00:00<00:00, 33010.42 examples/s]
+
+
+Generating NanoFEVER split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoFEVER split: 100%|██████████| 50/50 [00:00<00:00, 33125.13 examples/s]
+
+
+Generating NanoFiQA2018 split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoFiQA2018 split: 100%|██████████| 50/50 [00:00<00:00, 34255.99 examples/s]
+
+
+Generating NanoHotpotQA split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoHotpotQA split: 100%|██████████| 50/50 [00:00<00:00, 27909.93 examples/s]
+
+
+Generating NanoMSMARCO split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoMSMARCO split: 100%|██████████| 50/50 [00:00<00:00, 33130.36 examples/s]
+
+
+Generating NanoNFCorpus split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoNFCorpus split: 100%|██████████| 50/50 [00:00<00:00, 34566.54 examples/s]
+
+
+Generating NanoNQ split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoNQ split: 100%|██████████| 50/50 [00:00<00:00, 33721.69 examples/s]
+
+
+Generating NanoQuoraRetrieval split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoQuoraRetrieval split: 100%|██████████| 50/50 [00:00<00:00, 29895.25 examples/s]
+
+
+Generating NanoSCIDOCS split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoSCIDOCS split: 100%|██████████| 50/50 [00:00<00:00, 33031.22 examples/s]
+
+
+Generating NanoArguAna split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoArguAna split: 100%|██████████| 50/50 [00:00<00:00, 28563.77 examples/s]
+
+
+Generating NanoSciFact split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoSciFact split: 100%|██████████| 50/50 [00:00<00:00, 34100.03 examples/s]
+
+
+Generating NanoTouche2020 split:   0%|          | 0/49 [00:00<?, ? examples/s][A
+Generating NanoTouche2020 split: 100%|██████████| 49/49 [00:00<00:00, 35398.02 examples/s]
+
+
+Generating NanoClimateFEVER split:   0%|          | 0/148 [00:00<?, ? examples/s][A
+Generating NanoClimateFEVER split: 100%|██████████| 148/148 [00:00<00:00, 65411.70 examples/s]
+
+
+Generating NanoDBPedia split:   0%|          | 0/1158 [00:00<?, ? examples/s][A
+Generating NanoDBPedia split: 100%|██████████| 1158/1158 [00:00<00:00, 644592.44 examples/s]
+
+
+Generating NanoFEVER split:   0%|          | 0/57 [00:00<?, ? examples/s][A
+Generating NanoFEVER split: 100%|██████████| 57/57 [00:00<00:00, 40686.75 examples/s]
+
+
+Generating NanoFiQA2018 split:   0%|          | 0/123 [00:00<?, ? examples/s][A
+Generating NanoFiQA2018 split: 100%|██████████| 123/123 [00:00<00:00, 88082.53 examples/s]
+
+
+Generating NanoHotpotQA split:   0%|          | 0/100 [00:00<?, ? examples/s][A
+Generating NanoHotpotQA split: 100%|██████████| 100/100 [00:00<00:00, 70421.49 examples/s]
+
+
+Generating NanoMSMARCO split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoMSMARCO split: 100%|██████████| 50/50 [00:00<00:00, 36472.21 examples/s]
+
+
+Generating NanoNFCorpus split:   0%|          | 0/2518 [00:00<?, ? examples/s][A
+Generating NanoNFCorpus split: 100%|██████████| 2518/2518 [00:00<00:00, 1412688.27 examples/s]
+
+
+Generating NanoNQ split:   0%|          | 0/57 [00:00<?, ? examples/s][A
+Generating NanoNQ split: 100%|██████████| 57/57 [00:00<00:00, 36865.89 examples/s]
+
+
+Generating NanoQuoraRetrieval split:   0%|          | 0/70 [00:00<?, ? examples/s][A
+Generating NanoQuoraRetrieval split: 100%|██████████| 70/70 [00:00<00:00, 46818.89 examples/s]
+
+
+Generating NanoSCIDOCS split:   0%|          | 0/244 [00:00<?, ? examples/s][A
+Generating NanoSCIDOCS split: 100%|██████████| 244/244 [00:00<00:00, 170625.24 examples/s]
+
+
+Generating NanoArguAna split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoArguAna split: 100%|██████████| 50/50 [00:00<00:00, 34441.65 examples/s]
+
+
+Generating NanoSciFact split:   0%|          | 0/56 [00:00<?, ? examples/s][A
+Generating NanoSciFact split: 100%|██████████| 56/56 [00:00<00:00, 40489.75 examples/s]
+
+
+Generating NanoTouche2020 split:   0%|          | 0/932 [00:00<?, ? examples/s][A
+Generating NanoTouche2020 split: 100%|██████████| 932/932 [00:00<00:00, 531054.39 examples/s]
+
+                                                                          
+ZERO-SHOT 0.3608157066746452
+>> python /repo/finetune_eval.py /out/bert_retromae16k/final /out/bert_retromae16k_msmarco0 --recipe msmarco --seed 0
+
+
+
+                                                                          
+
+Generating train split:   0%|          | 0/502931 [00:00<?, ? examples/s]
+Generating train split:   9%|▉         | 45000/502931 [00:00<00:01, 440149.71 examples/s]
+Generating train split:  20%|██        | 102000/502931 [00:00<00:00, 507297.20 examples/s]
+Generating train split:  31%|███▏      | 158000/502931 [00:00<00:00, 524861.46 examples/s]
+Generating train split:  43%|████▎     | 218000/502931 [00:00<00:00, 545363.72 examples/s]
+Generating train split:  55%|█████▌    | 277000/502931 [00:00<00:00, 556879.79 examples/s]
+Generating train split:  66%|██████▌   | 333000/502931 [00:00<00:00, 555513.05 examples/s]
+Generating train split:  83%|████████▎ | 417000/502931 [00:00<00:00, 554386.62 examples/s]
+Generating train split:  99%|█████████▊| 496000/502931 [00:00<00:00, 541353.46 examples/s]
+Generating train split: 100%|██████████| 502931/502931 [00:00<00:00, 537732.49 examples/s]
+The `warmup_ratio` argument is deprecated in Transformers v5+, and will also be removed from Sentence Transformers once support for Transformers v4 is dropped. Since you're using Transformers v5+, please use `warmup_steps` (as a float) to specify the warmup ratio instead.
+[RANK 0] Detected kernel version 4.19.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+
+Computing widget examples:   0%|          | 0/1 [00:00<?, ?example/s]
+                                                                     
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+{'loss': '2.309', 'grad_norm': '4.839', 'learning_rate': '4.95e-06', 'epoch': '0.02545'}
+{'loss': '0.8889', 'grad_norm': '4.975', 'learning_rate': '9.95e-06', 'epoch': '0.05089'}
+{'loss': '0.6651', 'grad_norm': '5.132', 'learning_rate': '1.495e-05', 'epoch': '0.07634'}
+{'loss': '0.6122', 'grad_norm': '4.525', 'learning_rate': '1.995e-05', 'epoch': '0.1018'}
+{'loss': '0.5656', 'grad_norm': '3.641', 'learning_rate': '1.945e-05', 'epoch': '0.1272'}
+{'loss': '0.5315', 'grad_norm': '4.218', 'learning_rate': '1.889e-05', 'epoch': '0.1527'}
+{'loss': '0.5292', 'grad_norm': '4.467', 'learning_rate': '1.834e-05', 'epoch': '0.1781'}
+{'loss': '0.4997', 'grad_norm': '4.634', 'learning_rate': '1.778e-05', 'epoch': '0.2036'}
+{'loss': '0.5011', 'grad_norm': '4.21', 'learning_rate': '1.723e-05', 'epoch': '0.229'}
+{'loss': '0.5021', 'grad_norm': '4.044', 'learning_rate': '1.667e-05', 'epoch': '0.2545'}
+{'loss': '0.4911', 'grad_norm': '3.866', 'learning_rate': '1.612e-05', 'epoch': '0.2799'}
+{'loss': '0.4795', 'grad_norm': '4.054', 'learning_rate': '1.556e-05', 'epoch': '0.3053'}
+{'loss': '0.4835', 'grad_norm': '4.154', 'learning_rate': '1.501e-05', 'epoch': '0.3308'}
+{'loss': '0.4816', 'grad_norm': '3.656', 'learning_rate': '1.445e-05', 'epoch': '0.3562'}
+{'loss': '0.4583', 'grad_norm': '4.311', 'learning_rate': '1.389e-05', 'epoch': '0.3817'}
+{'loss': '0.4639', 'grad_norm': '3.566', 'learning_rate': '1.334e-05', 'epoch': '0.4071'}
+{'loss': '0.4603', 'grad_norm': '3.96', 'learning_rate': '1.278e-05', 'epoch': '0.4326'}
+{'loss': '0.469', 'grad_norm': '3.366', 'learning_rate': '1.223e-05', 'epoch': '0.458'}
+{'loss': '0.4665', 'grad_norm': '3.966', 'learning_rate': '1.167e-05', 'epoch': '0.4835'}
+{'loss': '0.4475', 'grad_norm': '3.574', 'learning_rate': '1.112e-05', 'epoch': '0.5089'}
+{'loss': '0.4364', 'grad_norm': '3.513', 'learning_rate': '1.056e-05', 'epoch': '0.5344'}
+{'loss': '0.4447', 'grad_norm': '3.698', 'learning_rate': '1.001e-05', 'epoch': '0.5598'}
+{'loss': '0.4449', 'grad_norm': '3.654', 'learning_rate': '9.45e-06', 'epoch': '0.5852'}
+{'loss': '0.4298', 'grad_norm': '3.799', 'learning_rate': '8.894e-06', 'epoch': '0.6107'}
+{'loss': '0.4386', 'grad_norm': '4.508', 'learning_rate': '8.339e-06', 'epoch': '0.6361'}
+{'loss': '0.4428', 'grad_norm': '3.819', 'learning_rate': '7.783e-06', 'epoch': '0.6616'}
+{'loss': '0.4449', 'grad_norm': '3.414', 'learning_rate': '7.228e-06', 'epoch': '0.687'}
+{'loss': '0.4262', 'grad_norm': '3.343', 'learning_rate': '6.672e-06', 'epoch': '0.7125'}
+{'loss': '0.4428', 'grad_norm': '3.581', 'learning_rate': '6.117e-06', 'epoch': '0.7379'}
+{'loss': '0.4347', 'grad_norm': '4.232', 'learning_rate': '5.561e-06', 'epoch': '0.7634'}
+{'loss': '0.4228', 'grad_norm': '3.262', 'learning_rate': '5.006e-06', 'epoch': '0.7888'}
+{'loss': '0.4291', 'grad_norm': '3.914', 'learning_rate': '4.45e-06', 'epoch': '0.8142'}
+{'loss': '0.4306', 'grad_norm': '3.667', 'learning_rate': '3.894e-06', 'epoch': '0.8397'}
+{'loss': '0.4292', 'grad_norm': '4.088', 'learning_rate': '3.339e-06', 'epoch': '0.8651'}
+{'loss': '0.4275', 'grad_norm': '3.622', 'learning_rate': '2.783e-06', 'epoch': '0.8906'}
+{'loss': '0.4325', 'grad_norm': '4.11', 'learning_rate': '2.228e-06', 'epoch': '0.916'}
+{'loss': '0.4211', 'grad_norm': '4.104', 'learning_rate': '1.672e-06', 'epoch': '0.9415'}
+{'loss': '0.4242', 'grad_norm': '3.577', 'learning_rate': '1.117e-06', 'epoch': '0.9669'}
+{'loss': '0.4248', 'grad_norm': '2.789', 'learning_rate': '5.611e-07', 'epoch': '0.9924'}
+{'loss': '0.3892', 'grad_norm': '3.12', 'learning_rate': '5.556e-09', 'epoch': '1.018'}
+{'train_runtime': '867.5', 'train_samples_per_second': '590.2', 'train_steps_per_second': '4.611', 'train_loss': '0.5231', 'epoch': '1.018'}
+FINETUNED msmarco 0 0.46063301901965986
+>> python /repo/finetune_eval.py /out/bert_retromae16k/final /out/bert_retromae16k_msmarco1 --recipe msmarco --seed 1
+
+
+
+                                                                          
+The `warmup_ratio` argument is deprecated in Transformers v5+, and will also be removed from Sentence Transformers once support for Transformers v4 is dropped. Since you're using Transformers v5+, please use `warmup_steps` (as a float) to specify the warmup ratio instead.
+[RANK 0] Detected kernel version 4.19.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+
+Computing widget examples:   0%|          | 0/1 [00:00<?, ?example/s]
+                                                                     
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+{'loss': '2.301', 'grad_norm': '5.223', 'learning_rate': '4.95e-06', 'epoch': '0.02545'}
+{'loss': '0.9049', 'grad_norm': '5.772', 'learning_rate': '9.95e-06', 'epoch': '0.05089'}
+{'loss': '0.6794', 'grad_norm': '5.363', 'learning_rate': '1.495e-05', 'epoch': '0.07634'}
+{'loss': '0.6011', 'grad_norm': '4.298', 'learning_rate': '1.995e-05', 'epoch': '0.1018'}
+{'loss': '0.5541', 'grad_norm': '4.004', 'learning_rate': '1.945e-05', 'epoch': '0.1272'}
+{'loss': '0.5374', 'grad_norm': '3.375', 'learning_rate': '1.889e-05', 'epoch': '0.1527'}
+{'loss': '0.5304', 'grad_norm': '4.169', 'learning_rate': '1.834e-05', 'epoch': '0.1781'}
+{'loss': '0.5085', 'grad_norm': '3.609', 'learning_rate': '1.778e-05', 'epoch': '0.2036'}
+{'loss': '0.5005', 'grad_norm': '3.791', 'learning_rate': '1.723e-05', 'epoch': '0.229'}
+{'loss': '0.4972', 'grad_norm': '3.735', 'learning_rate': '1.667e-05', 'epoch': '0.2545'}
+{'loss': '0.4846', 'grad_norm': '3.979', 'learning_rate': '1.612e-05', 'epoch': '0.2799'}
+{'loss': '0.4932', 'grad_norm': '4.17', 'learning_rate': '1.556e-05', 'epoch': '0.3053'}
+{'loss': '0.4804', 'grad_norm': '4.044', 'learning_rate': '1.501e-05', 'epoch': '0.3308'}
+{'loss': '0.4724', 'grad_norm': '3.138', 'learning_rate': '1.445e-05', 'epoch': '0.3562'}
+{'loss': '0.4621', 'grad_norm': '3.407', 'learning_rate': '1.389e-05', 'epoch': '0.3817'}
+{'loss': '0.4696', 'grad_norm': '3.883', 'learning_rate': '1.334e-05', 'epoch': '0.4071'}
+{'loss': '0.461', 'grad_norm': '3.765', 'learning_rate': '1.278e-05', 'epoch': '0.4326'}
+{'loss': '0.4592', 'grad_norm': '4.134', 'learning_rate': '1.223e-05', 'epoch': '0.458'}
+{'loss': '0.4493', 'grad_norm': '3.388', 'learning_rate': '1.167e-05', 'epoch': '0.4835'}
+{'loss': '0.4478', 'grad_norm': '3.617', 'learning_rate': '1.112e-05', 'epoch': '0.5089'}
+{'loss': '0.4389', 'grad_norm': '3.071', 'learning_rate': '1.056e-05', 'epoch': '0.5344'}
+{'loss': '0.4503', 'grad_norm': '3.857', 'learning_rate': '1.001e-05', 'epoch': '0.5598'}
+{'loss': '0.4364', 'grad_norm': '3.891', 'learning_rate': '9.45e-06', 'epoch': '0.5852'}
+{'loss': '0.4497', 'grad_norm': '3.699', 'learning_rate': '8.894e-06', 'epoch': '0.6107'}
+{'loss': '0.4431', 'grad_norm': '3.223', 'learning_rate': '8.339e-06', 'epoch': '0.6361'}
+{'loss': '0.4532', 'grad_norm': '3.879', 'learning_rate': '7.783e-06', 'epoch': '0.6616'}
+{'loss': '0.4332', 'grad_norm': '3.513', 'learning_rate': '7.228e-06', 'epoch': '0.687'}
+{'loss': '0.4282', 'grad_norm': '3.654', 'learning_rate': '6.672e-06', 'epoch': '0.7125'}
+{'loss': '0.4405', 'grad_norm': '3.075', 'learning_rate': '6.117e-06', 'epoch': '0.7379'}
+{'loss': '0.4331', 'grad_norm': '3.545', 'learning_rate': '5.561e-06', 'epoch': '0.7634'}
+{'loss': '0.4424', 'grad_norm': '3.244', 'learning_rate': '5.006e-06', 'epoch': '0.7888'}
+{'loss': '0.4152', 'grad_norm': '3.632', 'learning_rate': '4.45e-06', 'epoch': '0.8142'}
+{'loss': '0.4372', 'grad_norm': '3.598', 'learning_rate': '3.894e-06', 'epoch': '0.8397'}
+{'loss': '0.4266', 'grad_norm': '3.161', 'learning_rate': '3.339e-06', 'epoch': '0.8651'}
+{'loss': '0.43', 'grad_norm': '3.785', 'learning_rate': '2.783e-06', 'epoch': '0.8906'}
+{'loss': '0.4255', 'grad_norm': '3.863', 'learning_rate': '2.228e-06', 'epoch': '0.916'}
+{'loss': '0.4398', 'grad_norm': '3.394', 'learning_rate': '1.672e-06', 'epoch': '0.9415'}
+{'loss': '0.4264', 'grad_norm': '3.763', 'learning_rate': '1.117e-06', 'epoch': '0.9669'}
+{'loss': '0.424', 'grad_norm': '3.248', 'learning_rate': '5.611e-07', 'epoch': '0.9924'}
+{'loss': '0.3842', 'grad_norm': '3.498', 'learning_rate': '5.556e-09', 'epoch': '1.018'}
+{'train_runtime': '861.7', 'train_samples_per_second': '594.2', 'train_steps_per_second': '4.642', 'train_loss': '0.5238', 'epoch': '1.018'}
+FINETUNED msmarco 1 0.45501685339018005

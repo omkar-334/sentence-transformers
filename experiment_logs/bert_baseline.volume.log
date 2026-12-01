@@ -1,0 +1,682 @@
+>> python /repo/finetune_eval.py google-bert/bert-base-uncased /out/bert_baseline_zs
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[transformers] [1mBertModel LOAD REPORT[0m from: google-bert/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+
+Generating NanoClimateFEVER split:   0%|          | 0/3408 [00:00<?, ? examples/s][A
+Generating NanoClimateFEVER split: 100%|██████████| 3408/3408 [00:00<00:00, 134448.75 examples/s]
+
+
+Generating NanoDBPedia split:   0%|          | 0/6045 [00:00<?, ? examples/s][A
+Generating NanoDBPedia split: 100%|██████████| 6045/6045 [00:00<00:00, 443703.83 examples/s]
+
+
+Generating NanoFEVER split:   0%|          | 0/4996 [00:00<?, ? examples/s][A
+Generating NanoFEVER split: 100%|██████████| 4996/4996 [00:00<00:00, 212120.45 examples/s]
+
+
+Generating NanoFiQA2018 split:   0%|          | 0/4598 [00:00<?, ? examples/s][A
+Generating NanoFiQA2018 split: 100%|██████████| 4598/4598 [00:00<00:00, 271018.56 examples/s]
+
+
+Generating NanoHotpotQA split:   0%|          | 0/5090 [00:00<?, ? examples/s][A
+Generating NanoHotpotQA split: 100%|██████████| 5090/5090 [00:00<00:00, 566647.40 examples/s]
+
+
+Generating NanoMSMARCO split:   0%|          | 0/5043 [00:00<?, ? examples/s][A
+Generating NanoMSMARCO split: 100%|██████████| 5043/5043 [00:00<00:00, 643383.47 examples/s]
+
+
+Generating NanoNFCorpus split:   0%|          | 0/2953 [00:00<?, ? examples/s][A
+Generating NanoNFCorpus split: 100%|██████████| 2953/2953 [00:00<00:00, 198872.51 examples/s]
+
+
+Generating NanoNQ split:   0%|          | 0/5035 [00:00<?, ? examples/s][A
+Generating NanoNQ split: 100%|██████████| 5035/5035 [00:00<00:00, 394624.32 examples/s]
+
+
+Generating NanoQuoraRetrieval split:   0%|          | 0/5046 [00:00<?, ? examples/s][A
+Generating NanoQuoraRetrieval split: 100%|██████████| 5046/5046 [00:00<00:00, 1163713.53 examples/s]
+
+
+Generating NanoSCIDOCS split:   0%|          | 0/2210 [00:00<?, ? examples/s][A
+Generating NanoSCIDOCS split: 100%|██████████| 2210/2210 [00:00<00:00, 217847.52 examples/s]
+
+
+Generating NanoArguAna split:   0%|          | 0/3635 [00:00<?, ? examples/s][A
+Generating NanoArguAna split: 100%|██████████| 3635/3635 [00:00<00:00, 231004.47 examples/s]
+
+
+Generating NanoSciFact split:   0%|          | 0/2919 [00:00<?, ? examples/s][A
+Generating NanoSciFact split: 100%|██████████| 2919/2919 [00:00<00:00, 186992.90 examples/s]
+
+
+Generating NanoTouche2020 split:   0%|          | 0/5745 [00:00<?, ? examples/s][A
+Generating NanoTouche2020 split: 100%|██████████| 5745/5745 [00:00<00:00, 138841.83 examples/s]
+
+
+Generating NanoClimateFEVER split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoClimateFEVER split: 100%|██████████| 50/50 [00:00<00:00, 7236.05 examples/s]
+
+
+Generating NanoDBPedia split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoDBPedia split: 100%|██████████| 50/50 [00:00<00:00, 14549.41 examples/s]
+
+
+Generating NanoFEVER split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoFEVER split: 100%|██████████| 50/50 [00:00<00:00, 15949.14 examples/s]
+
+
+Generating NanoFiQA2018 split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoFiQA2018 split: 100%|██████████| 50/50 [00:00<00:00, 16928.90 examples/s]
+
+
+Generating NanoHotpotQA split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoHotpotQA split: 100%|██████████| 50/50 [00:00<00:00, 21155.57 examples/s]
+
+
+Generating NanoMSMARCO split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoMSMARCO split: 100%|██████████| 50/50 [00:00<00:00, 19475.78 examples/s]
+
+
+Generating NanoNFCorpus split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoNFCorpus split: 100%|██████████| 50/50 [00:00<00:00, 23942.82 examples/s]
+
+
+Generating NanoNQ split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoNQ split: 100%|██████████| 50/50 [00:00<00:00, 25355.48 examples/s]
+
+
+Generating NanoQuoraRetrieval split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoQuoraRetrieval split: 100%|██████████| 50/50 [00:00<00:00, 23555.57 examples/s]
+
+
+Generating NanoSCIDOCS split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoSCIDOCS split: 100%|██████████| 50/50 [00:00<00:00, 25194.04 examples/s]
+
+
+Generating NanoArguAna split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoArguAna split: 100%|██████████| 50/50 [00:00<00:00, 19162.57 examples/s]
+
+
+Generating NanoSciFact split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoSciFact split: 100%|██████████| 50/50 [00:00<00:00, 19176.59 examples/s]
+
+
+Generating NanoTouche2020 split:   0%|          | 0/49 [00:00<?, ? examples/s][A
+Generating NanoTouche2020 split: 100%|██████████| 49/49 [00:00<00:00, 25959.44 examples/s]
+
+
+Generating NanoClimateFEVER split:   0%|          | 0/148 [00:00<?, ? examples/s][A
+Generating NanoClimateFEVER split: 100%|██████████| 148/148 [00:00<00:00, 53370.90 examples/s]
+
+
+Generating NanoDBPedia split:   0%|          | 0/1158 [00:00<?, ? examples/s][A
+Generating NanoDBPedia split: 100%|██████████| 1158/1158 [00:00<00:00, 556103.05 examples/s]
+
+
+Generating NanoFEVER split:   0%|          | 0/57 [00:00<?, ? examples/s][A
+Generating NanoFEVER split: 100%|██████████| 57/57 [00:00<00:00, 38307.21 examples/s]
+
+
+Generating NanoFiQA2018 split:   0%|          | 0/123 [00:00<?, ? examples/s][A
+Generating NanoFiQA2018 split: 100%|██████████| 123/123 [00:00<00:00, 82425.21 examples/s]
+
+
+Generating NanoHotpotQA split:   0%|          | 0/100 [00:00<?, ? examples/s][A
+Generating NanoHotpotQA split: 100%|██████████| 100/100 [00:00<00:00, 45844.40 examples/s]
+
+
+Generating NanoMSMARCO split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoMSMARCO split: 100%|██████████| 50/50 [00:00<00:00, 34022.58 examples/s]
+
+
+Generating NanoNFCorpus split:   0%|          | 0/2518 [00:00<?, ? examples/s][A
+Generating NanoNFCorpus split: 100%|██████████| 2518/2518 [00:00<00:00, 1270756.52 examples/s]
+
+
+Generating NanoNQ split:   0%|          | 0/57 [00:00<?, ? examples/s][A
+Generating NanoNQ split: 100%|██████████| 57/57 [00:00<00:00, 39792.83 examples/s]
+
+
+Generating NanoQuoraRetrieval split:   0%|          | 0/70 [00:00<?, ? examples/s][A
+Generating NanoQuoraRetrieval split: 100%|██████████| 70/70 [00:00<00:00, 41155.21 examples/s]
+
+
+Generating NanoSCIDOCS split:   0%|          | 0/244 [00:00<?, ? examples/s][A
+Generating NanoSCIDOCS split: 100%|██████████| 244/244 [00:00<00:00, 128941.69 examples/s]
+
+
+Generating NanoArguAna split:   0%|          | 0/50 [00:00<?, ? examples/s][A
+Generating NanoArguAna split: 100%|██████████| 50/50 [00:00<00:00, 33651.35 examples/s]
+
+
+Generating NanoSciFact split:   0%|          | 0/56 [00:00<?, ? examples/s][A
+Generating NanoSciFact split: 100%|██████████| 56/56 [00:00<00:00, 35566.48 examples/s]
+
+
+Generating NanoTouche2020 split:   0%|          | 0/932 [00:00<?, ? examples/s][A
+Generating NanoTouche2020 split: 100%|██████████| 932/932 [00:00<00:00, 400152.66 examples/s]
+
+                                                                          
+ZERO-SHOT 0.1949288885270493
+>> python /repo/finetune_eval.py google-bert/bert-base-uncased /out/bert_baseline_msmarco0 --recipe msmarco --seed 0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[transformers] [1mBertModel LOAD REPORT[0m from: google-bert/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+                                                                          
+
+Generating train split:   0%|          | 0/502931 [00:00<?, ? examples/s]
+Generating train split:   8%|▊         | 41000/502931 [00:00<00:01, 401065.51 examples/s]
+Generating train split:  18%|█▊        | 90000/502931 [00:00<00:00, 448115.07 examples/s]
+Generating train split:  28%|██▊       | 142000/502931 [00:00<00:00, 471446.39 examples/s]
+Generating train split:  39%|███▊      | 194000/502931 [00:00<00:00, 485565.10 examples/s]
+Generating train split:  49%|████▉     | 247000/502931 [00:00<00:00, 483370.02 examples/s]
+Generating train split:  60%|█████▉    | 300000/502931 [00:00<00:00, 497356.91 examples/s]
+Generating train split:  72%|███████▏  | 361000/502931 [00:00<00:00, 528725.13 examples/s]
+Generating train split:  82%|████████▏ | 414000/502931 [00:00<00:00, 524910.34 examples/s]
+Generating train split:  98%|█████████▊| 491000/502931 [00:00<00:00, 499112.70 examples/s]
+Generating train split: 100%|██████████| 502931/502931 [00:01<00:00, 492620.66 examples/s]
+The `warmup_ratio` argument is deprecated in Transformers v5+, and will also be removed from Sentence Transformers once support for Transformers v4 is dropped. Since you're using Transformers v5+, please use `warmup_steps` (as a float) to specify the warmup ratio instead.
+[RANK 0] Detected kernel version 4.19.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+
+Computing widget examples:   0%|          | 0/1 [00:00<?, ?example/s]
+                                                                     
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+{'loss': '2.436', 'grad_norm': '7.139', 'learning_rate': '4.95e-06', 'epoch': '0.02545'}
+{'loss': '1.132', 'grad_norm': '6.6', 'learning_rate': '9.95e-06', 'epoch': '0.05089'}
+{'loss': '0.7709', 'grad_norm': '6.566', 'learning_rate': '1.495e-05', 'epoch': '0.07634'}
+{'loss': '0.6877', 'grad_norm': '5.853', 'learning_rate': '1.995e-05', 'epoch': '0.1018'}
+{'loss': '0.6202', 'grad_norm': '4.443', 'learning_rate': '1.945e-05', 'epoch': '0.1272'}
+{'loss': '0.5831', 'grad_norm': '5.277', 'learning_rate': '1.889e-05', 'epoch': '0.1527'}
+{'loss': '0.5772', 'grad_norm': '5.266', 'learning_rate': '1.834e-05', 'epoch': '0.1781'}
+{'loss': '0.54', 'grad_norm': '5.526', 'learning_rate': '1.778e-05', 'epoch': '0.2036'}
+{'loss': '0.5387', 'grad_norm': '6.263', 'learning_rate': '1.723e-05', 'epoch': '0.229'}
+{'loss': '0.5324', 'grad_norm': '4.816', 'learning_rate': '1.667e-05', 'epoch': '0.2545'}
+{'loss': '0.5212', 'grad_norm': '4.473', 'learning_rate': '1.612e-05', 'epoch': '0.2799'}
+{'loss': '0.5068', 'grad_norm': '4.942', 'learning_rate': '1.556e-05', 'epoch': '0.3053'}
+{'loss': '0.4986', 'grad_norm': '5.009', 'learning_rate': '1.501e-05', 'epoch': '0.3308'}
+{'loss': '0.5077', 'grad_norm': '3.975', 'learning_rate': '1.445e-05', 'epoch': '0.3562'}
+{'loss': '0.473', 'grad_norm': '5.261', 'learning_rate': '1.389e-05', 'epoch': '0.3817'}
+{'loss': '0.4873', 'grad_norm': '3.998', 'learning_rate': '1.334e-05', 'epoch': '0.4071'}
+{'loss': '0.4844', 'grad_norm': '4.342', 'learning_rate': '1.278e-05', 'epoch': '0.4326'}
+{'loss': '0.4837', 'grad_norm': '3.753', 'learning_rate': '1.223e-05', 'epoch': '0.458'}
+{'loss': '0.4858', 'grad_norm': '4.392', 'learning_rate': '1.167e-05', 'epoch': '0.4835'}
+{'loss': '0.4678', 'grad_norm': '3.79', 'learning_rate': '1.112e-05', 'epoch': '0.5089'}
+{'loss': '0.4495', 'grad_norm': '4.953', 'learning_rate': '1.056e-05', 'epoch': '0.5344'}
+{'loss': '0.4613', 'grad_norm': '4.212', 'learning_rate': '1.001e-05', 'epoch': '0.5598'}
+{'loss': '0.4567', 'grad_norm': '4.018', 'learning_rate': '9.45e-06', 'epoch': '0.5852'}
+{'loss': '0.4471', 'grad_norm': '4.515', 'learning_rate': '8.894e-06', 'epoch': '0.6107'}
+{'loss': '0.451', 'grad_norm': '4.7', 'learning_rate': '8.339e-06', 'epoch': '0.6361'}
+{'loss': '0.4453', 'grad_norm': '4.019', 'learning_rate': '7.783e-06', 'epoch': '0.6616'}
+{'loss': '0.4551', 'grad_norm': '3.905', 'learning_rate': '7.228e-06', 'epoch': '0.687'}
+{'loss': '0.4362', 'grad_norm': '3.937', 'learning_rate': '6.672e-06', 'epoch': '0.7125'}
+{'loss': '0.4464', 'grad_norm': '4.411', 'learning_rate': '6.117e-06', 'epoch': '0.7379'}
+{'loss': '0.4463', 'grad_norm': '4.283', 'learning_rate': '5.561e-06', 'epoch': '0.7634'}
+{'loss': '0.4317', 'grad_norm': '3.742', 'learning_rate': '5.006e-06', 'epoch': '0.7888'}
+{'loss': '0.4344', 'grad_norm': '4.361', 'learning_rate': '4.45e-06', 'epoch': '0.8142'}
+{'loss': '0.4425', 'grad_norm': '3.828', 'learning_rate': '3.894e-06', 'epoch': '0.8397'}
+{'loss': '0.4365', 'grad_norm': '4.799', 'learning_rate': '3.339e-06', 'epoch': '0.8651'}
+{'loss': '0.439', 'grad_norm': '4.606', 'learning_rate': '2.783e-06', 'epoch': '0.8906'}
+{'loss': '0.4416', 'grad_norm': '4.68', 'learning_rate': '2.228e-06', 'epoch': '0.916'}
+{'loss': '0.4284', 'grad_norm': '4.507', 'learning_rate': '1.672e-06', 'epoch': '0.9415'}
+{'loss': '0.4394', 'grad_norm': '4.146', 'learning_rate': '1.117e-06', 'epoch': '0.9669'}
+{'loss': '0.4399', 'grad_norm': '3.258', 'learning_rate': '5.611e-07', 'epoch': '0.9924'}
+{'loss': '0.3951', 'grad_norm': '3.63', 'learning_rate': '5.556e-09', 'epoch': '1.018'}
+{'train_runtime': '934', 'train_samples_per_second': '548.2', 'train_steps_per_second': '4.283', 'train_loss': '0.554', 'epoch': '1.018'}
+FINETUNED msmarco 0 0.4262070330337266
+>> python /repo/finetune_eval.py google-bert/bert-base-uncased /out/bert_baseline_msmarco1 --recipe msmarco --seed 1
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[transformers] [1mBertModel LOAD REPORT[0m from: google-bert/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+                                                                          
+The `warmup_ratio` argument is deprecated in Transformers v5+, and will also be removed from Sentence Transformers once support for Transformers v4 is dropped. Since you're using Transformers v5+, please use `warmup_steps` (as a float) to specify the warmup ratio instead.
+[RANK 0] Detected kernel version 4.19.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+
+Computing widget examples:   0%|          | 0/1 [00:00<?, ?example/s]
+                                                                     
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+{'loss': '2.418', 'grad_norm': '8.925', 'learning_rate': '4.95e-06', 'epoch': '0.02545'}
+{'loss': '1.135', 'grad_norm': '6.525', 'learning_rate': '9.95e-06', 'epoch': '0.05089'}
+{'loss': '0.7875', 'grad_norm': '5.904', 'learning_rate': '1.495e-05', 'epoch': '0.07634'}
+{'loss': '0.6653', 'grad_norm': '6.695', 'learning_rate': '1.995e-05', 'epoch': '0.1018'}
+{'loss': '0.6076', 'grad_norm': '5.307', 'learning_rate': '1.945e-05', 'epoch': '0.1272'}
+{'loss': '0.5926', 'grad_norm': '4.145', 'learning_rate': '1.889e-05', 'epoch': '0.1527'}
+{'loss': '0.5773', 'grad_norm': '5.056', 'learning_rate': '1.834e-05', 'epoch': '0.1781'}
+{'loss': '0.5445', 'grad_norm': '3.982', 'learning_rate': '1.778e-05', 'epoch': '0.2036'}
+{'loss': '0.5301', 'grad_norm': '5.341', 'learning_rate': '1.723e-05', 'epoch': '0.229'}
+{'loss': '0.5321', 'grad_norm': '4.378', 'learning_rate': '1.667e-05', 'epoch': '0.2545'}
+{'loss': '0.5159', 'grad_norm': '4.78', 'learning_rate': '1.612e-05', 'epoch': '0.2799'}
+{'loss': '0.512', 'grad_norm': '4.579', 'learning_rate': '1.556e-05', 'epoch': '0.3053'}
+{'loss': '0.5065', 'grad_norm': '4.61', 'learning_rate': '1.501e-05', 'epoch': '0.3308'}
+{'loss': '0.4908', 'grad_norm': '3.661', 'learning_rate': '1.445e-05', 'epoch': '0.3562'}
+{'loss': '0.4866', 'grad_norm': '4.074', 'learning_rate': '1.389e-05', 'epoch': '0.3817'}
+{'loss': '0.4881', 'grad_norm': '4.374', 'learning_rate': '1.334e-05', 'epoch': '0.4071'}
+{'loss': '0.4834', 'grad_norm': '4.434', 'learning_rate': '1.278e-05', 'epoch': '0.4326'}
+{'loss': '0.4704', 'grad_norm': '5.256', 'learning_rate': '1.223e-05', 'epoch': '0.458'}
+{'loss': '0.4717', 'grad_norm': '3.769', 'learning_rate': '1.167e-05', 'epoch': '0.4835'}
+{'loss': '0.4692', 'grad_norm': '4.476', 'learning_rate': '1.112e-05', 'epoch': '0.5089'}
+{'loss': '0.4536', 'grad_norm': '4.042', 'learning_rate': '1.056e-05', 'epoch': '0.5344'}
+{'loss': '0.4685', 'grad_norm': '4.741', 'learning_rate': '1.001e-05', 'epoch': '0.5598'}
+{'loss': '0.451', 'grad_norm': '4.427', 'learning_rate': '9.45e-06', 'epoch': '0.5852'}
+{'loss': '0.4563', 'grad_norm': '4.382', 'learning_rate': '8.894e-06', 'epoch': '0.6107'}
+{'loss': '0.4581', 'grad_norm': '4.555', 'learning_rate': '8.339e-06', 'epoch': '0.6361'}
+{'loss': '0.4668', 'grad_norm': '5.003', 'learning_rate': '7.783e-06', 'epoch': '0.6616'}
+{'loss': '0.4426', 'grad_norm': '4.019', 'learning_rate': '7.228e-06', 'epoch': '0.687'}
+{'loss': '0.4394', 'grad_norm': '4.228', 'learning_rate': '6.672e-06', 'epoch': '0.7125'}
+{'loss': '0.4546', 'grad_norm': '3.89', 'learning_rate': '6.117e-06', 'epoch': '0.7379'}
+{'loss': '0.4567', 'grad_norm': '4.01', 'learning_rate': '5.561e-06', 'epoch': '0.7634'}
+{'loss': '0.4493', 'grad_norm': '3.559', 'learning_rate': '5.006e-06', 'epoch': '0.7888'}
+{'loss': '0.4254', 'grad_norm': '4.32', 'learning_rate': '4.45e-06', 'epoch': '0.8142'}
+{'loss': '0.4442', 'grad_norm': '4.62', 'learning_rate': '3.894e-06', 'epoch': '0.8397'}
+{'loss': '0.4378', 'grad_norm': '3.888', 'learning_rate': '3.339e-06', 'epoch': '0.8651'}
+{'loss': '0.4324', 'grad_norm': '3.924', 'learning_rate': '2.783e-06', 'epoch': '0.8906'}
+{'loss': '0.4323', 'grad_norm': '4.343', 'learning_rate': '2.228e-06', 'epoch': '0.916'}
+{'loss': '0.446', 'grad_norm': '3.905', 'learning_rate': '1.672e-06', 'epoch': '0.9415'}
+{'loss': '0.4394', 'grad_norm': '4.458', 'learning_rate': '1.117e-06', 'epoch': '0.9669'}
+{'loss': '0.4267', 'grad_norm': '3.803', 'learning_rate': '5.611e-07', 'epoch': '0.9924'}
+{'loss': '0.3861', 'grad_norm': '4.101', 'learning_rate': '5.556e-09', 'epoch': '1.018'}
+{'train_runtime': '927.9', 'train_samples_per_second': '551.8', 'train_steps_per_second': '4.311', 'train_loss': '0.5538', 'epoch': '1.018'}
+FINETUNED msmarco 1 0.4281359359379126
+>> python /repo/finetune_eval.py google-bert/bert-base-uncased /out/bert_baseline_msmarco2 --recipe msmarco --seed 2
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[transformers] [1mBertModel LOAD REPORT[0m from: google-bert/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+                                                                          
+The `warmup_ratio` argument is deprecated in Transformers v5+, and will also be removed from Sentence Transformers once support for Transformers v4 is dropped. Since you're using Transformers v5+, please use `warmup_steps` (as a float) to specify the warmup ratio instead.
+[RANK 0] Detected kernel version 4.19.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+
+Computing widget examples:   0%|          | 0/1 [00:00<?, ?example/s]
+Computing widget examples: 100%|██████████| 1/1 [00:00<00:00,  9.70example/s]
+                                                                             
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                  
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+                                                   
+
+{'loss': '2.436', 'grad_norm': '9.662', 'learning_rate': '4.95e-06', 'epoch': '0.02545'}
+{'loss': '1.118', 'grad_norm': '6.823', 'learning_rate': '9.95e-06', 'epoch': '0.05089'}
+{'loss': '0.7736', 'grad_norm': '5.924', 'learning_rate': '1.495e-05', 'epoch': '0.07634'}
+{'loss': '0.6684', 'grad_norm': '4.831', 'learning_rate': '1.995e-05', 'epoch': '0.1018'}
+{'loss': '0.6143', 'grad_norm': '4.719', 'learning_rate': '1.945e-05', 'epoch': '0.1272'}
+{'loss': '0.5846', 'grad_norm': '5.715', 'learning_rate': '1.889e-05', 'epoch': '0.1527'}
+{'loss': '0.5746', 'grad_norm': '5.46', 'learning_rate': '1.834e-05', 'epoch': '0.1781'}
+{'loss': '0.5539', 'grad_norm': '5.547', 'learning_rate': '1.778e-05', 'epoch': '0.2036'}
+{'loss': '0.544', 'grad_norm': '5.215', 'learning_rate': '1.723e-05', 'epoch': '0.229'}
+{'loss': '0.5317', 'grad_norm': '5.194', 'learning_rate': '1.667e-05', 'epoch': '0.2545'}
+{'loss': '0.5239', 'grad_norm': '4.772', 'learning_rate': '1.612e-05', 'epoch': '0.2799'}
+{'loss': '0.5125', 'grad_norm': '4.359', 'learning_rate': '1.556e-05', 'epoch': '0.3053'}
+{'loss': '0.5147', 'grad_norm': '3.511', 'learning_rate': '1.501e-05', 'epoch': '0.3308'}
+{'loss': '0.5028', 'grad_norm': '4.781', 'learning_rate': '1.445e-05', 'epoch': '0.3562'}
+{'loss': '0.4744', 'grad_norm': '4.463', 'learning_rate': '1.389e-05', 'epoch': '0.3817'}
+{'loss': '0.4864', 'grad_norm': '4.653', 'learning_rate': '1.334e-05', 'epoch': '0.4071'}
+{'loss': '0.4802', 'grad_norm': '4.814', 'learning_rate': '1.278e-05', 'epoch': '0.4326'}
+{'loss': '0.4818', 'grad_norm': '4.26', 'learning_rate': '1.223e-05', 'epoch': '0.458'}
+{'loss': '0.4766', 'grad_norm': '5.024', 'learning_rate': '1.167e-05', 'epoch': '0.4835'}
+{'loss': '0.4847', 'grad_norm': '4.285', 'learning_rate': '1.112e-05', 'epoch': '0.5089'}
+{'loss': '0.4606', 'grad_norm': '3.74', 'learning_rate': '1.056e-05', 'epoch': '0.5344'}
+{'loss': '0.4678', 'grad_norm': '4.264', 'learning_rate': '1.001e-05', 'epoch': '0.5598'}
+{'loss': '0.4707', 'grad_norm': '4.779', 'learning_rate': '9.45e-06', 'epoch': '0.5852'}
+{'loss': '0.4482', 'grad_norm': '5.082', 'learning_rate': '8.894e-06', 'epoch': '0.6107'}
+{'loss': '0.4509', 'grad_norm': '3.871', 'learning_rate': '8.339e-06', 'epoch': '0.6361'}
+{'loss': '0.4282', 'grad_norm': '3.709', 'learning_rate': '7.783e-06', 'epoch': '0.6616'}
+{'loss': '0.4486', 'grad_norm': '4.52', 'learning_rate': '7.228e-06', 'epoch': '0.687'}
+{'loss': '0.4476', 'grad_norm': '4.106', 'learning_rate': '6.672e-06', 'epoch': '0.7125'}
+{'loss': '0.4337', 'grad_norm': '4.256', 'learning_rate': '6.117e-06', 'epoch': '0.7379'}
+{'loss': '0.4358', 'grad_norm': '4.41', 'learning_rate': '5.561e-06', 'epoch': '0.7634'}
+{'loss': '0.4379', 'grad_norm': '3.852', 'learning_rate': '5.006e-06', 'epoch': '0.7888'}
+{'loss': '0.4446', 'grad_norm': '4.493', 'learning_rate': '4.45e-06', 'epoch': '0.8142'}
+{'loss': '0.4461', 'grad_norm': '4.212', 'learning_rate': '3.894e-06', 'epoch': '0.8397'}
+{'loss': '0.439', 'grad_norm': '4.62', 'learning_rate': '3.339e-06', 'epoch': '0.8651'}
+{'loss': '0.4366', 'grad_norm': '4.879', 'learning_rate': '2.783e-06', 'epoch': '0.8906'}
+{'loss': '0.4301', 'grad_norm': '4.179', 'learning_rate': '2.228e-06', 'epoch': '0.916'}
+{'loss': '0.4323', 'grad_norm': '3.914', 'learning_rate': '1.672e-06', 'epoch': '0.9415'}
+{'loss': '0.4311', 'grad_norm': '4.004', 'learning_rate': '1.117e-06', 'epoch': '0.9669'}
+{'loss': '0.4275', 'grad_norm': '3.93', 'learning_rate': '5.611e-07', 'epoch': '0.9924'}
+{'loss': '0.3883', 'grad_norm': '4.093', 'learning_rate': '5.556e-09', 'epoch': '1.018'}
+{'train_runtime': '916.7', 'train_samples_per_second': '558.5', 'train_steps_per_second': '4.363', 'train_loss': '0.5536', 'epoch': '1.018'}
+FINETUNED msmarco 2 0.43002744165490725
+>> python /repo/finetune_eval.py google-bert/bert-base-uncased /out/bert_baseline_nq0 --recipe nq --seed 0
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+[transformers] [1mBertModel LOAD REPORT[0m from: google-bert/bert-base-uncased
+Key                                        | Status     |  | 
+-------------------------------------------+------------+--+-
+cls.predictions.bias                       | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.bias   | UNEXPECTED |  | 
+cls.predictions.transform.dense.bias       | UNEXPECTED |  | 
+cls.seq_relationship.bias                  | UNEXPECTED |  | 
+cls.seq_relationship.weight                | UNEXPECTED |  | 
+cls.predictions.transform.dense.weight     | UNEXPECTED |  | 
+cls.predictions.transform.LayerNorm.weight | UNEXPECTED |  | 
+
+Notes:
+- UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
+
+                                                                          
+
+Generating train split:   0%|          | 0/100231 [00:00<?, ? examples/s]
+Generating train split:  56%|█████▌    | 56000/100231 [00:00<00:00, 551591.79 examples/s]
+Generating train split: 100%|██████████| 100231/100231 [00:00<00:00, 541436.28 examples/s]
+The `warmup_ratio` argument is deprecated in Transformers v5+, and will also be removed from Sentence Transformers once support for Transformers v4 is dropped. Since you're using Transformers v5+, please use `warmup_steps` (as a float) to specify the warmup ratio instead.
+[RANK 0] Detected kernel version 4.19.0, which is below the recommended minimum of 5.5.0; this can cause the process to hang. It is recommended to upgrade the kernel to the minimum version or higher.
+
+Computing widget examples:   0%|          | 0/1 [00:00<?, ?example/s]
+                                                                     
+
+                                                 
+
+                                                 
+
+                                                 
+
+                                                 
+
+                                                 
+
+                                                 
+
+                                                 
+
+{'loss': '0.5334', 'grad_norm': '3.081', 'learning_rate': '4.639e-05', 'epoch': '0.1279'}
+{'loss': '0.1107', 'grad_norm': '1.816', 'learning_rate': '3.713e-05', 'epoch': '0.2558'}
+{'loss': '0.08917', 'grad_norm': '1.842', 'learning_rate': '2.787e-05', 'epoch': '0.3836'}
+{'loss': '0.08518', 'grad_norm': '1.784', 'learning_rate': '1.861e-05', 'epoch': '0.5115'}
+{'loss': '0.07042', 'grad_norm': '2.321', 'learning_rate': '9.352e-06', 'epoch': '0.6394'}
+{'loss': '0.07371', 'grad_norm': '1.268', 'learning_rate': '9.259e-08', 'epoch': '0.7673'}
+{'train_runtime': '88.56', 'train_samples_per_second': '867.2', 'train_steps_per_second': '6.775', 'train_loss': '0.1604', 'epoch': '0.7673'}
+FINETUNED nq 0 0.4388876653482094
