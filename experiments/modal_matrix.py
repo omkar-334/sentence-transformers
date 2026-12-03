@@ -35,6 +35,9 @@ JOBS = {
     "bert_len256_16k": (BERT, "--max_steps 16000 --max_seq_length 256", [("msmarco", 0)]),  # 4: sequence length
     "modernbert_baseline": (MBERT, None, [("msmarco", 0), ("nq", 0)]),  # 3: base model, 2: recipe
     "modernbert_retromae16k": (MBERT, "--max_steps 16000", [("msmarco", 0), ("nq", 0)]),
+    # corrected baselines: the *_baseline jobs above ran with mean pooling by mistake; these use CLS like every other run
+    "bert_baseline_cls": (BERT, None, MSM3 + [("nq", 0)]),
+    "modernbert_baseline_cls": (MBERT, None, [("msmarco", 0), ("nq", 0)]),
 }
 
 
@@ -84,8 +87,9 @@ def job(name: str):
 
 
 @app.local_entrypoint()
-def main():
-    calls = {n: job.spawn(n) for n in JOBS}
+def main(only: str = ""):
+    names = only.split(",") if only else list(JOBS)
+    calls = {n: job.spawn(n) for n in names}
     res = {}
     for n, c in calls.items():
         res[n] = c.get()

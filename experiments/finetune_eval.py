@@ -7,6 +7,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import os
 
 from datasets import load_dataset
 from transformers import set_seed
@@ -26,11 +27,12 @@ p.add_argument("--zero_shot", action="store_true")
 a = p.parse_args()
 set_seed(a.seed)
 
-try:
-    model = SentenceTransformer(a.model)  # a RetroMAE-saved ST model (CLS pooling)
-except Exception:
+if os.path.exists(os.path.join(a.model, "modules.json")):  # a RetroMAE-saved ST model (CLS pooling)
+    model = SentenceTransformer(a.model)
+else:  # a plain Hub model: build it explicitly with CLS pooling (SentenceTransformer(name) would default to mean pooling)
     t = Transformer(a.model, max_seq_length=a.max_seq_length)
     model = SentenceTransformer(modules=[t, Pooling(t.get_embedding_dimension(), "cls")])
+assert model[1].pooling_mode == "cls", "all runs must use CLS pooling"
 model.max_seq_length = a.max_seq_length
 evaluator = NanoBEIREvaluator()
 key = "NanoBEIR_mean_cosine_ndcg@10"
